@@ -11,7 +11,7 @@
     "return_3m_pct": -11.99168,
     "return_6m_pct": -1.752929,
     "return_1y_pct": 21.531431,
-    "return_2y_pct": 6.40285,
+    "return_2y_pct": 6.402857,
     "sma20": 455.242496,
     "sma50": 463.329996,
     "sma200": 468.711142,
@@ -20,9 +20,9 @@
     "rsi14": 53.361934,
     "high_52w": 542.072449,
     "low_52w": 339.32547,
-    "volume": 1201381.0,
-    "avg_volume20": 633519.25,
-    "volume_ratio": 1.896361,
+    "volume": 1201435.0,
+    "avg_volume20": 633521.95,
+    "volume_ratio": 1.896438,
     "trend_score": -2,
     "trend_label": "Bearish",
     "alerts": [
@@ -31,7 +31,7 @@
       "High volume: 1.9× 20-day average"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.620612+00:00"
+    "fetched_at": "2026-12-04T21:14:49.827195+00:00"
   },
   {
     "symbol": "AARTIPHARM",
@@ -44,7 +44,7 @@
     "return_1m_pct": 20.465793,
     "return_3m_pct": 26.957145,
     "return_6m_pct": 68.969732,
-    "return_1y_pct": 58.428434,
+    "return_1y_pct": 58.42842,
     "return_2y_pct": 70.378008,
     "sma20": 996.332498,
     "sma50": 935.650997,
@@ -54,16 +54,16 @@
     "rsi14": 69.833278,
     "high_52w": 1070.699951,
     "low_52w": 590.518372,
-    "volume": 890810.0,
-    "avg_volume20": 613600.85,
-    "volume_ratio": 1.451774,
+    "volume": 890866.0,
+    "avg_volume20": 613603.65,
+    "volume_ratio": 1.451859,
     "trend_score": 8,
     "trend_label": "Strong bullish",
     "alerts": [
       "52-week breakout"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.624023+00:00"
+    "fetched_at": "2026-12-04T21:14:49.828894+00:00"
   },
   {
     "symbol": "ADANIGREEN",
@@ -86,9 +86,9 @@
     "rsi14": 34.136893,
     "high_52w": 1604.5,
     "low_52w": 772.799988,
-    "volume": 1969931.0,
-    "avg_volume20": 4140988.2,
-    "volume_ratio": 0.475715,
+    "volume": 1970495.0,
+    "avg_volume20": 4141016.4,
+    "volume_ratio": 0.475848,
     "trend_score": -6,
     "trend_label": "Strong bearish",
     "alerts": [
@@ -96,7 +96,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.627435+00:00"
+    "fetched_at": "2026-12-04T21:14:49.830566+00:00"
   },
   {
     "symbol": "AEROENTER",
@@ -119,14 +119,14 @@
     "rsi14": 53.338145,
     "high_52w": 154.729996,
     "low_52w": 64.75238,
-    "volume": 619626.0,
-    "avg_volume20": 669280.6,
-    "volume_ratio": 0.925809,
+    "volume": 620776.0,
+    "avg_volume20": 669338.1,
+    "volume_ratio": 0.927448,
     "trend_score": 4,
     "trend_label": "Bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.630740+00:00"
+    "fetched_at": "2026-12-04T21:14:49.832277+00:00"
   },
   {
     "symbol": "AFFLE",
@@ -156,7 +156,7 @@
     "trend_label": "Strong bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.634106+00:00"
+    "fetched_at": "2026-12-04T21:14:49.833931+00:00"
   },
   {
     "symbol": "AGOL",
@@ -186,7 +186,7 @@
     "trend_label": "Bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.637441+00:00"
+    "fetched_at": "2026-12-04T21:14:49.835579+00:00"
   },
   {
     "symbol": "AURUM",
@@ -218,41 +218,40 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.640786+00:00"
+    "fetched_at": "2026-12-04T21:14:49.837223+00:00"
   },
   {
     "symbol": "BEWLTD-SM",
     "yahoo_symbol": "BEWLTD.NS",
     "sector": "Industrial & Capital Goods",
     "asset_type": "Equity",
-    "as_of": "2026-12-02",
-    "close": 36.0,
-    "daily_change_pct": -0.277004,
-    "return_1m_pct": -18.73589,
-    "return_3m_pct": -28.0,
-    "return_6m_pct": -44.487277,
-    "return_1y_pct": -71.084337,
-    "return_2y_pct": -86.747653,
-    "sma20": 38.71,
-    "sma50": 48.144,
-    "sma200": 65.78,
-    "ema20": 39.036779,
-    "ema50": 44.724021,
-    "rsi14": 27.840253,
+    "as_of": "2026-12-03",
+    "close": 36.5,
+    "daily_change_pct": 1.388889,
+    "return_1m_pct": -16.380301,
+    "return_3m_pct": -27.0,
+    "return_6m_pct": -42.338072,
+    "return_1y_pct": -69.85962,
+    "return_2y_pct": -83.20681,
+    "sma20": 38.355,
+    "sma50": 47.891,
+    "sma200": 65.459,
+    "ema20": 38.795181,
+    "ema50": 44.401511,
+    "rsi14": 31.14972,
     "high_52w": 124.699997,
     "low_52w": 35.25,
-    "volume": 10000.0,
-    "avg_volume20": 44425.0,
-    "volume_ratio": 0.225098,
+    "volume": 22000.0,
+    "avg_volume20": 43950.0,
+    "volume_ratio": 0.500569,
     "trend_score": -6,
     "trend_label": "Strong bearish",
     "alerts": [
       "Price below 200 DMA",
-      "Price below 50 DMA",
-      "RSI below 30: oversold condition"
+      "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.644194+00:00"
+    "fetched_at": "2026-12-04T21:14:49.838818+00:00"
   },
   {
     "symbol": "BLUEJET",
@@ -275,14 +274,14 @@
     "rsi14": 56.141772,
     "high_52w": 624.943726,
     "low_52w": 326.567413,
-    "volume": 505436.0,
-    "avg_volume20": 986482.55,
-    "volume_ratio": 0.512362,
+    "volume": 505439.0,
+    "avg_volume20": 986482.7,
+    "volume_ratio": 0.512365,
     "trend_score": 4,
     "trend_label": "Bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.647518+00:00"
+    "fetched_at": "2026-12-04T21:14:49.840399+00:00"
   },
   {
     "symbol": "CAMS",
@@ -304,17 +303,17 @@
     "ema50": 713.496603,
     "rsi14": 52.161354,
     "high_52w": 825.720276,
-    "low_52w": 614.575562,
-    "volume": 1041063.0,
-    "avg_volume20": 1971824.05,
-    "volume_ratio": 0.52797,
+    "low_52w": 614.575623,
+    "volume": 1041267.0,
+    "avg_volume20": 1971834.25,
+    "volume_ratio": 0.52807,
     "trend_score": 0,
     "trend_label": "Neutral / watch",
     "alerts": [
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.650927+00:00"
+    "fetched_at": "2026-12-04T21:14:49.842018+00:00"
   },
   {
     "symbol": "CHEMTECH",
@@ -346,41 +345,40 @@
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.654275+00:00"
+    "fetched_at": "2026-12-04T21:14:49.843678+00:00"
   },
   {
     "symbol": "CTLLAB",
     "yahoo_symbol": "CTLLAB.BO",
     "sector": "Healthcare & Pharmaceuticals",
     "asset_type": "Equity",
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "close": 31.75,
-    "daily_change_pct": 0.793651,
+    "daily_change_pct": 0.0,
     "return_1m_pct": 5.833333,
     "return_3m_pct": -13.251363,
     "return_6m_pct": -16.005289,
     "return_1y_pct": -24.404762,
     "return_2y_pct": -57.094595,
-    "sma20": 31.1495,
-    "sma50": 32.1908,
-    "sma200": 37.96865,
-    "ema20": 31.627186,
-    "ema50": 32.518053,
+    "sma20": 31.237,
+    "sma50": 32.1238,
+    "sma200": 37.89165,
+    "ema20": 31.638882,
+    "ema50": 32.487933,
     "rsi14": 50.413937,
     "high_52w": 47.150002,
     "low_52w": 30.0,
-    "volume": 8400.0,
+    "volume": 0.0,
     "avg_volume20": 3900.0,
-    "volume_ratio": 2.153846,
+    "volume_ratio": 0.0,
     "trend_score": -2,
     "trend_label": "Bearish",
     "alerts": [
       "Price below 200 DMA",
-      "Price below 50 DMA",
-      "High volume: 2.2× 20-day average"
+      "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.657550+00:00"
+    "fetched_at": "2026-12-04T21:14:49.845201+00:00"
   },
   {
     "symbol": "CYBERTECH-BE",
@@ -394,7 +392,7 @@
     "return_3m_pct": -6.651365,
     "return_6m_pct": -13.466364,
     "return_1y_pct": -13.844473,
-    "return_2y_pct": -27.60095,
+    "return_2y_pct": -27.600957,
     "sma20": 123.843999,
     "sma50": 128.5818,
     "sma200": 128.38522,
@@ -413,7 +411,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.660939+00:00"
+    "fetched_at": "2026-12-04T21:14:49.846807+00:00"
   },
   {
     "symbol": "CYIENT",
@@ -436,9 +434,9 @@
     "rsi14": 75.895317,
     "high_52w": 1320.400024,
     "low_52w": 745.20874,
-    "volume": 5961000.0,
-    "avg_volume20": 709782.65,
-    "volume_ratio": 8.398346,
+    "volume": 5961025.0,
+    "avg_volume20": 709783.9,
+    "volume_ratio": 8.398366,
     "trend_score": 7,
     "trend_label": "Strong bullish",
     "alerts": [
@@ -447,7 +445,7 @@
       "RSI above 75: overbought risk"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.664310+00:00"
+    "fetched_at": "2026-12-04T21:14:49.848433+00:00"
   },
   {
     "symbol": "EDELWEISS",
@@ -470,9 +468,9 @@
     "rsi14": 34.496441,
     "high_52w": 142.729996,
     "low_52w": 98.576645,
-    "volume": 1715028.0,
-    "avg_volume20": 3932395.8,
-    "volume_ratio": 0.436128,
+    "volume": 1715798.0,
+    "avg_volume20": 3932434.3,
+    "volume_ratio": 0.43632,
     "trend_score": -6,
     "trend_label": "Strong bearish",
     "alerts": [
@@ -480,7 +478,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.667767+00:00"
+    "fetched_at": "2026-12-04T21:14:49.850061+00:00"
   },
   {
     "symbol": "EIEL",
@@ -513,7 +511,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.670997+00:00"
+    "fetched_at": "2026-12-04T21:14:49.851608+00:00"
   },
   {
     "symbol": "ELECTCAST",
@@ -546,7 +544,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.674353+00:00"
+    "fetched_at": "2026-12-04T21:14:49.853211+00:00"
   },
   {
     "symbol": "ELLEN",
@@ -569,16 +567,16 @@
     "rsi14": 46.282743,
     "high_52w": 397.149994,
     "low_52w": 180.5,
-    "volume": 146213.0,
-    "avg_volume20": 431606.75,
-    "volume_ratio": 0.338764,
+    "volume": 146216.0,
+    "avg_volume20": 431606.9,
+    "volume_ratio": 0.338771,
     "trend_score": -1,
     "trend_label": "Neutral / watch",
     "alerts": [
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.677669+00:00"
+    "fetched_at": "2026-12-04T21:14:49.854756+00:00"
   },
   {
     "symbol": "FAIRCHEMOR-BE",
@@ -611,37 +609,37 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.681055+00:00"
+    "fetched_at": "2026-12-04T21:14:49.856374+00:00"
   },
   {
     "symbol": "FLORACORP",
     "yahoo_symbol": "FLORACORP.BO",
     "sector": "Other / Review",
     "asset_type": "Equity",
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "close": 7.51,
     "daily_change_pct": 0.0,
-    "return_1m_pct": 9.47522,
-    "return_3m_pct": 4.305561,
-    "return_6m_pct": 1.761519,
-    "return_1y_pct": -10.701541,
-    "return_2y_pct": -34.295713,
-    "sma20": 7.202,
-    "sma50": 6.7158,
-    "sma200": 7.47365,
-    "ema20": 7.191189,
-    "ema50": 6.987124,
+    "return_1m_pct": 4.305561,
+    "return_3m_pct": 9.795323,
+    "return_6m_pct": 1.349533,
+    "return_1y_pct": -6.242197,
+    "return_2y_pct": -33.006243,
+    "sma20": 7.2175,
+    "sma50": 6.73,
+    "sma200": 7.4671,
+    "ema20": 7.221552,
+    "ema50": 7.007629,
     "rsi14": 57.522866,
     "high_52w": 10.72,
     "low_52w": 5.67,
     "volume": 0.0,
-    "avg_volume20": 3338.3,
+    "avg_volume20": 3157.3,
     "volume_ratio": 0.0,
     "trend_score": 6,
     "trend_label": "Strong bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.684515+00:00"
+    "fetched_at": "2026-12-04T21:14:49.857996+00:00"
   },
   {
     "symbol": "GEMAROMA",
@@ -674,7 +672,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.687723+00:00"
+    "fetched_at": "2026-12-04T21:14:49.859521+00:00"
   },
   {
     "symbol": "GLAND",
@@ -688,7 +686,7 @@
     "return_3m_pct": 20.306327,
     "return_6m_pct": 53.624466,
     "return_1y_pct": 95.311505,
-    "return_2y_pct": 99.098613,
+    "return_2y_pct": 99.098627,
     "sma20": 3322.064978,
     "sma50": 3122.081987,
     "sma200": 2434.153212,
@@ -697,16 +695,16 @@
     "rsi14": 65.775159,
     "high_52w": 3506.800049,
     "low_52w": 1584.826904,
-    "volume": 266232.0,
-    "avg_volume20": 410674.6,
-    "volume_ratio": 0.64828,
+    "volume": 266251.0,
+    "avg_volume20": 410675.55,
+    "volume_ratio": 0.648324,
     "trend_score": 6,
     "trend_label": "Strong bullish",
     "alerts": [
       "Within 2% of 52-week high"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.691069+00:00"
+    "fetched_at": "2026-12-04T21:14:49.861160+00:00"
   },
   {
     "symbol": "HDFCAMC",
@@ -729,14 +727,14 @@
     "rsi14": 52.982797,
     "high_52w": 2802.307617,
     "low_52w": 2168.960205,
-    "volume": 425328.0,
-    "avg_volume20": 886987.15,
-    "volume_ratio": 0.47952,
+    "volume": 425329.0,
+    "avg_volume20": 886987.2,
+    "volume_ratio": 0.479521,
     "trend_score": 4,
     "trend_label": "Bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.694434+00:00"
+    "fetched_at": "2026-12-04T21:14:49.862775+00:00"
   },
   {
     "symbol": "IEX",
@@ -759,9 +757,9 @@
     "rsi14": 44.974988,
     "high_52w": 150.559662,
     "low_52w": 100.900002,
-    "volume": 2367910.0,
-    "avg_volume20": 5269206.45,
-    "volume_ratio": 0.449386,
+    "volume": 2368854.0,
+    "avg_volume20": 5269253.65,
+    "volume_ratio": 0.449562,
     "trend_score": -5,
     "trend_label": "Bearish",
     "alerts": [
@@ -769,7 +767,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.697842+00:00"
+    "fetched_at": "2026-12-04T21:14:49.864387+00:00"
   },
   {
     "symbol": "IKIO",
@@ -792,14 +790,14 @@
     "rsi14": 54.201024,
     "high_52w": 231.729996,
     "low_52w": 107.330002,
-    "volume": 169256.0,
-    "avg_volume20": 1227772.5,
-    "volume_ratio": 0.137856,
+    "volume": 169276.0,
+    "avg_volume20": 1227773.5,
+    "volume_ratio": 0.137872,
     "trend_score": 6,
     "trend_label": "Strong bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.701177+00:00"
+    "fetched_at": "2026-12-04T21:14:49.865964+00:00"
   },
   {
     "symbol": "IMAGICAA",
@@ -822,9 +820,9 @@
     "rsi14": 34.975144,
     "high_52w": 60.209999,
     "low_52w": 37.459999,
-    "volume": 142838.0,
-    "avg_volume20": 332920.55,
-    "volume_ratio": 0.429045,
+    "volume": 143553.0,
+    "avg_volume20": 332956.3,
+    "volume_ratio": 0.431147,
     "trend_score": -6,
     "trend_label": "Strong bearish",
     "alerts": [
@@ -832,7 +830,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.704536+00:00"
+    "fetched_at": "2026-12-04T21:14:49.867573+00:00"
   },
   {
     "symbol": "JTLIND",
@@ -855,16 +853,16 @@
     "rsi14": 42.291715,
     "high_52w": 92.271095,
     "low_52w": 40.74308,
-    "volume": 1106130.0,
-    "avg_volume20": 2345263.35,
-    "volume_ratio": 0.471644,
+    "volume": 1106180.0,
+    "avg_volume20": 2345265.85,
+    "volume_ratio": 0.471665,
     "trend_score": -1,
     "trend_label": "Neutral / watch",
     "alerts": [
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.708233+00:00"
+    "fetched_at": "2026-12-04T21:14:49.869176+00:00"
   },
   {
     "symbol": "KOTAKBANK",
@@ -887,16 +885,16 @@
     "rsi14": 68.624395,
     "high_52w": 519.700012,
     "low_52w": 352.790924,
-    "volume": 10080589.0,
-    "avg_volume20": 18592065.75,
-    "volume_ratio": 0.542198,
+    "volume": 10082024.0,
+    "avg_volume20": 18592137.5,
+    "volume_ratio": 0.542274,
     "trend_score": 6,
     "trend_label": "Strong bullish",
     "alerts": [
       "Within 2% of 52-week high"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.711588+00:00"
+    "fetched_at": "2026-12-04T21:14:49.870771+00:00"
   },
   {
     "symbol": "LANDMARK",
@@ -929,7 +927,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.715341+00:00"
+    "fetched_at": "2026-12-04T21:14:49.872361+00:00"
   },
   {
     "symbol": "LIQUIDCASE",
@@ -952,9 +950,9 @@
     "rsi14": 100.0,
     "high_52w": 117.209999,
     "low_52w": 111.550003,
-    "volume": 18871081.0,
-    "avg_volume20": 24522279.4,
-    "volume_ratio": 0.769548,
+    "volume": 18879451.0,
+    "avg_volume20": 24522697.9,
+    "volume_ratio": 0.769877,
     "trend_score": 5,
     "trend_label": "Bullish",
     "alerts": [
@@ -962,7 +960,7 @@
       "RSI above 75: overbought risk"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.718726+00:00"
+    "fetched_at": "2026-12-04T21:14:49.873921+00:00"
   },
   {
     "symbol": "MAYURUNIQ",
@@ -985,9 +983,9 @@
     "rsi14": 40.173182,
     "high_52w": 876.966919,
     "low_52w": 474.205139,
-    "volume": 75336.0,
-    "avg_volume20": 98220.2,
-    "volume_ratio": 0.767011,
+    "volume": 75361.0,
+    "avg_volume20": 98221.45,
+    "volume_ratio": 0.767256,
     "trend_score": -5,
     "trend_label": "Bearish",
     "alerts": [
@@ -995,7 +993,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.722091+00:00"
+    "fetched_at": "2026-12-04T21:14:49.875509+00:00"
   },
   {
     "symbol": "MSPL",
@@ -1027,7 +1025,7 @@
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.725448+00:00"
+    "fetched_at": "2026-12-04T21:14:49.877231+00:00"
   },
   {
     "symbol": "NEWGEN",
@@ -1050,9 +1048,9 @@
     "rsi14": 33.900301,
     "high_52w": 891.024902,
     "low_52w": 397.846069,
-    "volume": 313908.0,
-    "avg_volume20": 519762.05,
-    "volume_ratio": 0.603946,
+    "volume": 313931.0,
+    "avg_volume20": 519763.2,
+    "volume_ratio": 0.603989,
     "trend_score": -6,
     "trend_label": "Strong bearish",
     "alerts": [
@@ -1060,7 +1058,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.728944+00:00"
+    "fetched_at": "2026-12-04T21:14:49.878859+00:00"
   },
   {
     "symbol": "OSWALPUMPS",
@@ -1083,9 +1081,9 @@
     "rsi14": 47.79184,
     "high_52w": 569.849976,
     "low_52w": 202.050003,
-    "volume": 1587949.0,
-    "avg_volume20": 465786.95,
-    "volume_ratio": 3.409175,
+    "volume": 1588112.0,
+    "avg_volume20": 465795.1,
+    "volume_ratio": 3.409465,
     "trend_score": -5,
     "trend_label": "Bearish",
     "alerts": [
@@ -1094,7 +1092,7 @@
       "High volume: 3.4× 20-day average"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.732198+00:00"
+    "fetched_at": "2026-12-04T21:14:49.880405+00:00"
   },
   {
     "symbol": "PAUSHAKLTD",
@@ -1126,7 +1124,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.735358+00:00"
+    "fetched_at": "2026-12-04T21:14:49.881898+00:00"
   },
   {
     "symbol": "PERSISTENT",
@@ -1140,7 +1138,7 @@
     "return_3m_pct": 9.893646,
     "return_6m_pct": 12.774947,
     "return_1y_pct": -2.810086,
-    "return_2y_pct": 9.079137,
+    "return_2y_pct": 9.079127,
     "sma20": 6100.5,
     "sma50": 5830.47,
     "sma200": 5303.126223,
@@ -1149,14 +1147,14 @@
     "rsi14": 54.070912,
     "high_52w": 6517.403809,
     "low_52w": 4283.62207,
-    "volume": 217464.0,
-    "avg_volume20": 544668.6,
-    "volume_ratio": 0.399259,
+    "volume": 217515.0,
+    "avg_volume20": 544671.15,
+    "volume_ratio": 0.399351,
     "trend_score": 6,
     "trend_label": "Strong bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.738850+00:00"
+    "fetched_at": "2026-12-04T21:14:49.883514+00:00"
   },
   {
     "symbol": "PRERINFRA",
@@ -1189,7 +1187,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.742221+00:00"
+    "fetched_at": "2026-12-04T21:14:49.885129+00:00"
   },
   {
     "symbol": "PRITIKAUTO",
@@ -1222,7 +1220,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.745592+00:00"
+    "fetched_at": "2026-12-04T21:14:49.886761+00:00"
   },
   {
     "symbol": "PVRINOX",
@@ -1245,14 +1243,14 @@
     "rsi14": 60.159081,
     "high_52w": 1714.400024,
     "low_52w": 918.599976,
-    "volume": 941579.0,
-    "avg_volume20": 821542.95,
-    "volume_ratio": 1.14611,
+    "volume": 941580.0,
+    "avg_volume20": 821543.0,
+    "volume_ratio": 1.146112,
     "trend_score": 6,
     "trend_label": "Strong bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.748979+00:00"
+    "fetched_at": "2026-12-04T21:14:49.888375+00:00"
   },
   {
     "symbol": "RADHEDE",
@@ -1284,7 +1282,7 @@
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.752329+00:00"
+    "fetched_at": "2026-12-04T21:14:49.889985+00:00"
   },
   {
     "symbol": "RAIN",
@@ -1307,9 +1305,9 @@
     "rsi14": 33.15095,
     "high_52w": 241.137985,
     "low_52w": 100.7024,
-    "volume": 3418956.0,
-    "avg_volume20": 3515369.6,
-    "volume_ratio": 0.972574,
+    "volume": 3419749.0,
+    "avg_volume20": 3515409.25,
+    "volume_ratio": 0.972788,
     "trend_score": -6,
     "trend_label": "Strong bearish",
     "alerts": [
@@ -1317,7 +1315,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.755664+00:00"
+    "fetched_at": "2026-12-04T21:14:49.891609+00:00"
   },
   {
     "symbol": "RAYMONDLSL",
@@ -1350,7 +1348,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.758958+00:00"
+    "fetched_at": "2026-12-04T21:14:49.893180+00:00"
   },
   {
     "symbol": "RELAXO",
@@ -1364,7 +1362,7 @@
     "return_3m_pct": -24.658919,
     "return_6m_pct": -17.865025,
     "return_1y_pct": -32.623248,
-    "return_2y_pct": -58.851063,
+    "return_2y_pct": -58.851059,
     "sma20": 280.065004,
     "sma50": 285.033002,
     "sma200": 324.896521,
@@ -1373,9 +1371,9 @@
     "rsi14": 40.271601,
     "high_52w": 435.041412,
     "low_52w": 235.245712,
-    "volume": 139955.0,
-    "avg_volume20": 200399.25,
-    "volume_ratio": 0.698381,
+    "volume": 139956.0,
+    "avg_volume20": 200399.3,
+    "volume_ratio": 0.698386,
     "trend_score": -5,
     "trend_label": "Bearish",
     "alerts": [
@@ -1383,7 +1381,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.762316+00:00"
+    "fetched_at": "2026-12-04T21:14:49.894828+00:00"
   },
   {
     "symbol": "RELIANCE",
@@ -1406,14 +1404,14 @@
     "rsi14": 52.658909,
     "high_52w": 1584.971802,
     "low_52w": 1158.0,
-    "volume": 25822957.0,
-    "avg_volume20": 16915621.5,
-    "volume_ratio": 1.526575,
+    "volume": 25838580.0,
+    "avg_volume20": 16916402.65,
+    "volume_ratio": 1.527428,
     "trend_score": 4,
     "trend_label": "Bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.765672+00:00"
+    "fetched_at": "2026-12-04T21:14:49.896493+00:00"
   },
   {
     "symbol": "SARLAPOLY",
@@ -1446,7 +1444,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.769071+00:00"
+    "fetched_at": "2026-12-04T21:14:49.898124+00:00"
   },
   {
     "symbol": "SEYAIND-BE",
@@ -1478,7 +1476,7 @@
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.772473+00:00"
+    "fetched_at": "2026-12-04T21:14:49.899761+00:00"
   },
   {
     "symbol": "SGFIN",
@@ -1501,16 +1499,16 @@
     "rsi14": 38.258914,
     "high_52w": 833.950012,
     "low_52w": 334.75,
-    "volume": 397458.0,
-    "avg_volume20": 1413378.75,
-    "volume_ratio": 0.281211,
+    "volume": 398083.0,
+    "avg_volume20": 1413410.0,
+    "volume_ratio": 0.281647,
     "trend_score": 0,
     "trend_label": "Neutral / watch",
     "alerts": [
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.775791+00:00"
+    "fetched_at": "2026-12-04T21:14:49.901324+00:00"
   },
   {
     "symbol": "SGMART",
@@ -1533,16 +1531,16 @@
     "rsi14": 38.286479,
     "high_52w": 1097.050049,
     "low_52w": 319.350006,
-    "volume": 1307685.0,
-    "avg_volume20": 3313372.25,
-    "volume_ratio": 0.394669,
+    "volume": 1308197.0,
+    "avg_volume20": 3313397.85,
+    "volume_ratio": 0.39482,
     "trend_score": 0,
     "trend_label": "Neutral / watch",
     "alerts": [
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.778986+00:00"
+    "fetched_at": "2026-12-04T21:14:49.902856+00:00"
   },
   {
     "symbol": "SILVER",
@@ -1575,7 +1573,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.782361+00:00"
+    "fetched_at": "2026-12-04T21:14:49.904497+00:00"
   },
   {
     "symbol": "SONACOMS",
@@ -1589,7 +1587,7 @@
     "return_3m_pct": 19.180864,
     "return_6m_pct": 58.962365,
     "return_1y_pct": 94.489116,
-    "return_2y_pct": 44.23345,
+    "return_2y_pct": 44.233463,
     "sma20": 909.222504,
     "sma50": 853.894003,
     "sma200": 689.565236,
@@ -1598,16 +1596,16 @@
     "rsi14": 71.362743,
     "high_52w": 969.0,
     "low_52w": 441.726746,
-    "volume": 2380310.0,
-    "avg_volume20": 2187644.4,
-    "volume_ratio": 1.08807,
+    "volume": 2380647.0,
+    "avg_volume20": 2187661.25,
+    "volume_ratio": 1.088216,
     "trend_score": 7,
     "trend_label": "Strong bullish",
     "alerts": [
       "52-week breakout"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.785702+00:00"
+    "fetched_at": "2026-12-04T21:14:49.906119+00:00"
   },
   {
     "symbol": "SONATSOFTW",
@@ -1621,18 +1619,18 @@
     "return_3m_pct": -23.609296,
     "return_6m_pct": -18.443317,
     "return_1y_pct": -36.303848,
-    "return_2y_pct": -57.590789,
+    "return_2y_pct": -57.590784,
     "sma20": 236.022581,
     "sma50": 243.017243,
-    "sma200": 265.073654,
+    "sma200": 265.073655,
     "ema20": 233.158166,
     "ema50": 244.42625,
     "rsi14": 36.510754,
     "high_52w": 363.005188,
     "low_52w": 204.980728,
-    "volume": 708772.0,
-    "avg_volume20": 881469.15,
-    "volume_ratio": 0.80408,
+    "volume": 709066.0,
+    "avg_volume20": 881483.85,
+    "volume_ratio": 0.8044,
     "trend_score": -6,
     "trend_label": "Strong bearish",
     "alerts": [
@@ -1640,7 +1638,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.789071+00:00"
+    "fetched_at": "2026-12-04T21:14:49.907736+00:00"
   },
   {
     "symbol": "STYL",
@@ -1673,7 +1671,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.792290+00:00"
+    "fetched_at": "2026-12-04T21:14:49.909270+00:00"
   },
   {
     "symbol": "SUNTECK",
@@ -1696,16 +1694,16 @@
     "rsi14": 76.409072,
     "high_52w": 429.148132,
     "low_52w": 267.350006,
-    "volume": 277930.0,
-    "avg_volume20": 273584.4,
-    "volume_ratio": 1.015884,
+    "volume": 277933.0,
+    "avg_volume20": 273584.55,
+    "volume_ratio": 1.015894,
     "trend_score": 5,
     "trend_label": "Bullish",
     "alerts": [
       "RSI above 75: overbought risk"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.795607+00:00"
+    "fetched_at": "2026-12-04T21:14:49.910906+00:00"
   },
   {
     "symbol": "SUPRIYA",
@@ -1728,9 +1726,9 @@
     "rsi14": 43.463456,
     "high_52w": 1051.250977,
     "low_52w": 552.693359,
-    "volume": 854859.0,
-    "avg_volume20": 670890.6,
-    "volume_ratio": 1.274215,
+    "volume": 854992.0,
+    "avg_volume20": 670897.25,
+    "volume_ratio": 1.274401,
     "trend_score": -3,
     "trend_label": "Bearish",
     "alerts": [
@@ -1738,7 +1736,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.799014+00:00"
+    "fetched_at": "2026-12-04T21:14:49.912541+00:00"
   },
   {
     "symbol": "SWSOLAR",
@@ -1761,16 +1759,16 @@
     "rsi14": 55.768495,
     "high_52w": 249.149994,
     "low_52w": 135.970001,
-    "volume": 1041708.0,
-    "avg_volume20": 1812216.45,
-    "volume_ratio": 0.574825,
+    "volume": 1041937.0,
+    "avg_volume20": 1812227.9,
+    "volume_ratio": 0.574948,
     "trend_score": 0,
     "trend_label": "Neutral / watch",
     "alerts": [
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.802345+00:00"
+    "fetched_at": "2026-12-04T21:14:49.914168+00:00"
   },
   {
     "symbol": "TARSONS",
@@ -1802,7 +1800,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.805686+00:00"
+    "fetched_at": "2026-12-04T21:14:49.915770+00:00"
   },
   {
     "symbol": "TIIL",
@@ -1834,7 +1832,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.809055+00:00"
+    "fetched_at": "2026-12-04T21:14:49.917407+00:00"
   },
   {
     "symbol": "TMCV",
@@ -1857,9 +1855,9 @@
     "rsi14": 41.629891,
     "high_52w": 499.659698,
     "low_52w": 320.432861,
-    "volume": 6871330.0,
-    "avg_volume20": 8918834.7,
-    "volume_ratio": 0.770429,
+    "volume": 6872266.0,
+    "avg_volume20": 8918881.5,
+    "volume_ratio": 0.77053,
     "trend_score": -3,
     "trend_label": "Bearish",
     "alerts": [
@@ -1867,7 +1865,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.812262+00:00"
+    "fetched_at": "2026-12-04T21:14:49.918918+00:00"
   },
   {
     "symbol": "TMPV",
@@ -1890,9 +1888,9 @@
     "rsi14": 42.530709,
     "high_52w": 397.651367,
     "low_52w": 252.550003,
-    "volume": 8052796.0,
-    "avg_volume20": 13619817.5,
-    "volume_ratio": 0.591256,
+    "volume": 8055563.0,
+    "avg_volume20": 13619955.85,
+    "volume_ratio": 0.591453,
     "trend_score": -5,
     "trend_label": "Bearish",
     "alerts": [
@@ -1900,7 +1898,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.815669+00:00"
+    "fetched_at": "2026-12-04T21:14:49.920541+00:00"
   },
   {
     "symbol": "TRANSWORLD",
@@ -1930,7 +1928,7 @@
     "trend_label": "Bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.819040+00:00"
+    "fetched_at": "2026-12-04T21:14:49.922157+00:00"
   },
   {
     "symbol": "VIYASH",
@@ -1953,9 +1951,9 @@
     "rsi14": 43.588872,
     "high_52w": 294.149994,
     "low_52w": 179.889999,
-    "volume": 929778.0,
-    "avg_volume20": 2446936.4,
-    "volume_ratio": 0.379976,
+    "volume": 929808.0,
+    "avg_volume20": 2446937.9,
+    "volume_ratio": 0.379988,
     "trend_score": -5,
     "trend_label": "Bearish",
     "alerts": [
@@ -1963,7 +1961,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.822391+00:00"
+    "fetched_at": "2026-12-04T21:14:49.923764+00:00"
   },
   {
     "symbol": "WCIL",
@@ -1986,9 +1984,9 @@
     "rsi14": 27.742128,
     "high_52w": 123.690002,
     "low_52w": 74.510002,
-    "volume": 108506.0,
-    "avg_volume20": 191260.05,
-    "volume_ratio": 0.567322,
+    "volume": 110006.0,
+    "avg_volume20": 191335.05,
+    "volume_ratio": 0.574939,
     "trend_score": -6,
     "trend_label": "Strong bearish",
     "alerts": [
@@ -1997,6 +1995,6 @@
       "RSI below 30: oversold condition"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-03T15:20:56.825725+00:00"
+    "fetched_at": "2026-12-04T21:14:49.925319+00:00"
   }
 ]
