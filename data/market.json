@@ -29,7 +29,7 @@
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.498508+00:00"
+    "fetched_at": "2026-12-28T23:02:38.599630+00:00"
   },
   {
     "symbol": "AARTIPHARM",
@@ -42,8 +42,8 @@
     "return_1m_pct": 18.543082,
     "return_3m_pct": 37.550209,
     "return_6m_pct": 71.481445,
-    "return_1y_pct": 61.749771,
-    "return_2y_pct": 101.923958,
+    "return_1y_pct": 61.749758,
+    "return_2y_pct": 101.923979,
     "sma20": 1137.954993,
     "sma50": 1010.216998,
     "sma200": 804.834732,
@@ -61,7 +61,7 @@
       "Within 2% of 52-week high"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.501158+00:00"
+    "fetched_at": "2026-12-28T23:02:38.601962+00:00"
   },
   {
     "symbol": "ADANIGREEN",
@@ -95,7 +95,7 @@
       "RSI below 30: oversold condition"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.504057+00:00"
+    "fetched_at": "2026-12-28T23:02:38.604271+00:00"
   },
   {
     "symbol": "AEROENTER",
@@ -125,7 +125,7 @@
     "trend_label": "Strong bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.506673+00:00"
+    "fetched_at": "2026-12-28T23:02:38.606525+00:00"
   },
   {
     "symbol": "AFFLE",
@@ -157,7 +157,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.509394+00:00"
+    "fetched_at": "2026-12-28T23:02:38.608845+00:00"
   },
   {
     "symbol": "AGOL",
@@ -189,7 +189,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.512224+00:00"
+    "fetched_at": "2026-12-28T23:02:38.611141+00:00"
   },
   {
     "symbol": "AURUM",
@@ -222,7 +222,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.514842+00:00"
+    "fetched_at": "2026-12-28T23:02:38.613451+00:00"
   },
   {
     "symbol": "BEWLTD-SM",
@@ -255,7 +255,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.517465+00:00"
+    "fetched_at": "2026-12-28T23:02:38.615653+00:00"
   },
   {
     "symbol": "BLUEJET",
@@ -288,7 +288,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.520047+00:00"
+    "fetched_at": "2026-12-28T23:02:38.617874+00:00"
   },
   {
     "symbol": "CAMS",
@@ -300,9 +300,9 @@
     "daily_change_pct": -1.75223,
     "return_1m_pct": 0.418118,
     "return_3m_pct": 2.793384,
-    "return_6m_pct": -10.092824,
+    "return_6m_pct": -10.09283,
     "return_1y_pct": -2.712,
-    "return_2y_pct": -28.647395,
+    "return_2y_pct": -28.647399,
     "sma20": 735.092499,
     "sma50": 713.582847,
     "sma200": 729.701398,
@@ -310,7 +310,7 @@
     "ema50": 723.873482,
     "rsi14": 46.711735,
     "high_52w": 825.720276,
-    "low_52w": 614.575623,
+    "low_52w": 614.575562,
     "volume": 1052780.0,
     "avg_volume20": 1401671.6,
     "volume_ratio": 0.751089,
@@ -320,7 +320,7 @@
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.522617+00:00"
+    "fetched_at": "2026-12-28T23:02:38.620174+00:00"
   },
   {
     "symbol": "CHEMTECH",
@@ -352,7 +352,7 @@
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.525285+00:00"
+    "fetched_at": "2026-12-28T23:02:38.622472+00:00"
   },
   {
     "symbol": "CTLLAB",
@@ -385,7 +385,7 @@
       "RSI above 75: overbought risk"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.527920+00:00"
+    "fetched_at": "2026-12-28T23:02:38.624702+00:00"
   },
   {
     "symbol": "CYBERTECH-BE",
@@ -417,7 +417,7 @@
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.530508+00:00"
+    "fetched_at": "2026-12-28T23:02:38.627125+00:00"
   },
   {
     "symbol": "CYIENT",
@@ -431,7 +431,7 @@
     "return_3m_pct": 38.02744,
     "return_6m_pct": 68.05643,
     "return_1y_pct": 29.52827,
-    "return_2y_pct": -26.885831,
+    "return_2y_pct": -26.885827,
     "sma20": 1390.735004,
     "sma50": 1240.996572,
     "sma200": 994.082758,
@@ -447,7 +447,7 @@
     "trend_label": "Strong bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.533117+00:00"
+    "fetched_at": "2026-12-28T23:02:38.629455+00:00"
   },
   {
     "symbol": "EDELWEISS",
@@ -461,7 +461,7 @@
     "return_3m_pct": -22.4072,
     "return_6m_pct": -13.107228,
     "return_1y_pct": 4.044379,
-    "return_2y_pct": -10.946001,
+    "return_2y_pct": -10.946006,
     "sma20": 115.887499,
     "sma50": 122.9502,
     "sma200": 119.717648,
@@ -480,7 +480,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.535702+00:00"
+    "fetched_at": "2026-12-28T23:02:38.631738+00:00"
   },
   {
     "symbol": "EIEL",
@@ -514,7 +514,7 @@
       "RSI below 30: oversold condition"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.538231+00:00"
+    "fetched_at": "2026-12-28T23:02:38.633932+00:00"
   },
   {
     "symbol": "ELECTCAST",
@@ -549,7 +549,7 @@
       "RSI below 30: oversold condition"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.540941+00:00"
+    "fetched_at": "2026-12-28T23:02:38.636219+00:00"
   },
   {
     "symbol": "ELLEN",
@@ -583,7 +583,7 @@
       "RSI below 30: oversold condition"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.543771+00:00"
+    "fetched_at": "2026-12-28T23:02:38.638435+00:00"
   },
   {
     "symbol": "FAIRCHEMOR-BE",
@@ -616,7 +616,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.546356+00:00"
+    "fetched_at": "2026-12-28T23:02:38.640696+00:00"
   },
   {
     "symbol": "FLORACORP",
@@ -646,7 +646,7 @@
     "trend_label": "Strong bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.549135+00:00"
+    "fetched_at": "2026-12-28T23:02:38.642991+00:00"
   },
   {
     "symbol": "GEMAROMA",
@@ -679,7 +679,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.551752+00:00"
+    "fetched_at": "2026-12-28T23:02:38.645142+00:00"
   },
   {
     "symbol": "GLAND",
@@ -693,7 +693,7 @@
     "return_3m_pct": 15.274634,
     "return_6m_pct": 47.397982,
     "return_1y_pct": 102.868618,
-    "return_2y_pct": 94.170854,
+    "return_2y_pct": 94.170868,
     "sma20": 3390.365002,
     "sma50": 3242.605986,
     "sma200": 2550.761919,
@@ -709,7 +709,7 @@
     "trend_label": "Bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.554377+00:00"
+    "fetched_at": "2026-12-28T23:02:38.647405+00:00"
   },
   {
     "symbol": "HDFCAMC",
@@ -739,7 +739,7 @@
     "trend_label": "Bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.557141+00:00"
+    "fetched_at": "2026-12-28T23:02:38.649710+00:00"
   },
   {
     "symbol": "IEX",
@@ -772,7 +772,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.559803+00:00"
+    "fetched_at": "2026-12-28T23:02:38.651978+00:00"
   },
   {
     "symbol": "IKIO",
@@ -806,7 +806,7 @@
       "High volume: 2.1× 20-day average"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.562406+00:00"
+    "fetched_at": "2026-12-28T23:02:38.654265+00:00"
   },
   {
     "symbol": "IMAGICAA",
@@ -839,7 +839,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.565058+00:00"
+    "fetched_at": "2026-12-28T23:02:38.656542+00:00"
   },
   {
     "symbol": "JTLIND",
@@ -872,7 +872,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.567686+00:00"
+    "fetched_at": "2026-12-28T23:02:38.658818+00:00"
   },
   {
     "symbol": "KOTAKBANK",
@@ -902,7 +902,7 @@
     "trend_label": "Bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.570244+00:00"
+    "fetched_at": "2026-12-28T23:02:38.661068+00:00"
   },
   {
     "symbol": "LANDMARK",
@@ -916,7 +916,7 @@
     "return_3m_pct": -18.550443,
     "return_6m_pct": -6.529353,
     "return_1y_pct": -18.770638,
-    "return_2y_pct": -39.338848,
+    "return_2y_pct": -39.338853,
     "sma20": 423.540002,
     "sma50": 444.564002,
     "sma200": 445.096426,
@@ -936,32 +936,32 @@
       "Death cross: 50 DMA crossed below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.572930+00:00"
+    "fetched_at": "2026-12-28T23:02:38.663366+00:00"
   },
   {
     "symbol": "LIQUIDCASE",
     "yahoo_symbol": "LIQUIDCASE.NS",
     "sector": "ETF / Cash & Commodities",
     "asset_type": "ETF",
-    "as_of": "2026-12-24",
-    "close": 117.660004,
-    "daily_change_pct": 0.06804,
-    "return_1m_pct": 0.546921,
-    "return_3m_pct": 1.431038,
-    "return_6m_pct": 2.643293,
-    "return_1y_pct": 5.232096,
-    "return_2y_pct": 11.220345,
-    "sma20": 117.333001,
-    "sma50": 116.9398,
-    "sma200": 115.21255,
-    "ema20": 117.337364,
-    "ema50": 116.954791,
+    "as_of": "2026-12-28",
+    "close": 117.669998,
+    "daily_change_pct": 0.008494,
+    "return_1m_pct": 0.495347,
+    "return_3m_pct": 1.413427,
+    "return_6m_pct": 2.625148,
+    "return_1y_pct": 5.203397,
+    "return_2y_pct": 11.18775,
+    "sma20": 117.384501,
+    "sma50": 116.991001,
+    "sma200": 115.2591,
+    "ema20": 117.388559,
+    "ema50": 117.005483,
     "rsi14": 100.0,
-    "high_52w": 117.660004,
-    "low_52w": 111.830002,
-    "volume": 15294310.0,
-    "avg_volume20": 19338731.3,
-    "volume_ratio": 0.790864,
+    "high_52w": 117.669998,
+    "low_52w": 111.870003,
+    "volume": 21405118.0,
+    "avg_volume20": 19088796.3,
+    "volume_ratio": 1.121345,
     "trend_score": 5,
     "trend_label": "Bullish",
     "alerts": [
@@ -969,7 +969,7 @@
       "RSI above 75: overbought risk"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.575588+00:00"
+    "fetched_at": "2026-12-28T23:02:38.665532+00:00"
   },
   {
     "symbol": "MAYURUNIQ",
@@ -1002,7 +1002,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.578161+00:00"
+    "fetched_at": "2026-12-28T23:02:38.668036+00:00"
   },
   {
     "symbol": "MSPL",
@@ -1035,7 +1035,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.580739+00:00"
+    "fetched_at": "2026-12-28T23:02:38.670348+00:00"
   },
   {
     "symbol": "NEWGEN",
@@ -1049,7 +1049,7 @@
     "return_3m_pct": -25.892678,
     "return_6m_pct": -21.116472,
     "return_1y_pct": -56.008704,
-    "return_2y_pct": -73.72639,
+    "return_2y_pct": -73.726387,
     "sma20": 406.442502,
     "sma50": 431.610001,
     "sma200": 472.014796,
@@ -1070,7 +1070,7 @@
       "RSI below 30: oversold condition"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.583294+00:00"
+    "fetched_at": "2026-12-28T23:02:38.672605+00:00"
   },
   {
     "symbol": "OSWALPUMPS",
@@ -1103,7 +1103,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.585815+00:00"
+    "fetched_at": "2026-12-28T23:02:38.674766+00:00"
   },
   {
     "symbol": "PAUSHAKLTD",
@@ -1136,7 +1136,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.588256+00:00"
+    "fetched_at": "2026-12-28T23:02:38.676890+00:00"
   },
   {
     "symbol": "PERSISTENT",
@@ -1150,7 +1150,7 @@
     "return_3m_pct": 12.467387,
     "return_6m_pct": 25.21371,
     "return_1y_pct": -2.958896,
-    "return_2y_pct": -3.860049,
+    "return_2y_pct": -3.860041,
     "sma20": 6303.25,
     "sma50": 6095.65,
     "sma200": 5387.017117,
@@ -1168,7 +1168,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.590873+00:00"
+    "fetched_at": "2026-12-28T23:02:38.679136+00:00"
   },
   {
     "symbol": "PRERINFRA",
@@ -1201,7 +1201,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.593424+00:00"
+    "fetched_at": "2026-12-28T23:02:38.681407+00:00"
   },
   {
     "symbol": "PRITIKAUTO",
@@ -1234,7 +1234,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.596033+00:00"
+    "fetched_at": "2026-12-28T23:02:38.683658+00:00"
   },
   {
     "symbol": "PVRINOX",
@@ -1264,7 +1264,7 @@
     "trend_label": "Bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.598598+00:00"
+    "fetched_at": "2026-12-28T23:02:38.685899+00:00"
   },
   {
     "symbol": "RADHEDE",
@@ -1297,7 +1297,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.601176+00:00"
+    "fetched_at": "2026-12-28T23:02:38.688172+00:00"
   },
   {
     "symbol": "RAIN",
@@ -1330,7 +1330,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.603830+00:00"
+    "fetched_at": "2026-12-28T23:02:38.690458+00:00"
   },
   {
     "symbol": "RAYMONDLSL",
@@ -1362,7 +1362,7 @@
       "Price below 200 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.606332+00:00"
+    "fetched_at": "2026-12-28T23:02:38.692664+00:00"
   },
   {
     "symbol": "RELAXO",
@@ -1376,7 +1376,7 @@
     "return_3m_pct": -13.377753,
     "return_6m_pct": -29.648666,
     "return_1y_pct": -36.069761,
-    "return_2y_pct": -60.546902,
+    "return_2y_pct": -60.546906,
     "sma20": 261.134998,
     "sma50": 275.536002,
     "sma200": 317.643986,
@@ -1395,7 +1395,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.609004+00:00"
+    "fetched_at": "2026-12-28T23:02:38.694926+00:00"
   },
   {
     "symbol": "RELIANCE",
@@ -1429,7 +1429,7 @@
       "RSI below 30: oversold condition"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.611548+00:00"
+    "fetched_at": "2026-12-28T23:02:38.697265+00:00"
   },
   {
     "symbol": "SARLAPOLY",
@@ -1462,7 +1462,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.614222+00:00"
+    "fetched_at": "2026-12-28T23:02:38.699556+00:00"
   },
   {
     "symbol": "SEYAIND-BE",
@@ -1495,7 +1495,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.616850+00:00"
+    "fetched_at": "2026-12-28T23:02:38.701824+00:00"
   },
   {
     "symbol": "SGFIN",
@@ -1527,7 +1527,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.619373+00:00"
+    "fetched_at": "2026-12-28T23:02:38.703983+00:00"
   },
   {
     "symbol": "SGMART",
@@ -1559,32 +1559,32 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.621885+00:00"
+    "fetched_at": "2026-12-28T23:02:38.706136+00:00"
   },
   {
     "symbol": "SILVER",
     "yahoo_symbol": "SILVER.NS",
     "sector": "ETF / Cash & Commodities",
     "asset_type": "ETF",
-    "as_of": "2026-12-24",
-    "close": 147.240005,
-    "daily_change_pct": 2.620581,
-    "return_1m_pct": -3.607198,
-    "return_3m_pct": -37.044637,
-    "return_6m_pct": -36.292831,
-    "return_1y_pct": -23.220523,
-    "return_2y_pct": 60.095687,
-    "sma20": 150.238,
-    "sma50": 172.485599,
-    "sma200": 220.45595,
-    "ema20": 152.612976,
-    "ema50": 170.145811,
-    "rsi14": 38.28114,
+    "as_of": "2026-12-28",
+    "close": 145.419998,
+    "daily_change_pct": -1.236082,
+    "return_1m_pct": -0.137342,
+    "return_3m_pct": -36.776661,
+    "return_6m_pct": -35.268194,
+    "return_1y_pct": -24.551212,
+    "return_2y_pct": 55.446278,
+    "sma20": 150.173,
+    "sma50": 169.597399,
+    "sma200": 219.17425,
+    "ema20": 151.403513,
+    "ema50": 168.298531,
+    "rsi14": 36.722665,
     "high_52w": 367.119995,
     "low_52w": 143.389999,
-    "volume": 647835.0,
-    "avg_volume20": 1841784.75,
-    "volume_ratio": 0.351743,
+    "volume": 583967.0,
+    "avg_volume20": 1553474.2,
+    "volume_ratio": 0.37591,
     "trend_score": -6,
     "trend_label": "Strong bearish",
     "alerts": [
@@ -1592,7 +1592,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.624519+00:00"
+    "fetched_at": "2026-12-28T23:02:38.708346+00:00"
   },
   {
     "symbol": "SONACOMS",
@@ -1606,7 +1606,7 @@
     "return_3m_pct": 20.389371,
     "return_6m_pct": 58.581186,
     "return_1y_pct": 102.073287,
-    "return_2y_pct": 53.701243,
+    "return_2y_pct": 53.701258,
     "sma20": 967.857501,
     "sma50": 905.298002,
     "sma200": 723.317638,
@@ -1622,7 +1622,7 @@
     "trend_label": "Strong bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.627135+00:00"
+    "fetched_at": "2026-12-28T23:02:38.710685+00:00"
   },
   {
     "symbol": "SONATSOFTW",
@@ -1635,11 +1635,11 @@
     "return_1m_pct": -8.808582,
     "return_3m_pct": -25.828831,
     "return_6m_pct": -25.483771,
-    "return_1y_pct": -37.421281,
+    "return_1y_pct": -37.421276,
     "return_2y_pct": -67.887448,
     "sma20": 222.916,
     "sma50": 231.400055,
-    "sma200": 260.966143,
+    "sma200": 260.966144,
     "ema20": 221.651313,
     "ema50": 233.473846,
     "rsi14": 34.658313,
@@ -1655,7 +1655,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.629723+00:00"
+    "fetched_at": "2026-12-28T23:02:38.712970+00:00"
   },
   {
     "symbol": "STYL",
@@ -1688,7 +1688,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.632194+00:00"
+    "fetched_at": "2026-12-28T23:02:38.715125+00:00"
   },
   {
     "symbol": "SUNTECK",
@@ -1702,7 +1702,7 @@
     "return_3m_pct": 21.153177,
     "return_6m_pct": 11.288759,
     "return_1y_pct": -12.167589,
-    "return_2y_pct": -30.873344,
+    "return_2y_pct": -30.873348,
     "sma20": 337.43,
     "sma50": 310.443,
     "sma200": 307.770701,
@@ -1718,7 +1718,7 @@
     "trend_label": "Strong bullish",
     "alerts": [],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.634763+00:00"
+    "fetched_at": "2026-12-28T23:02:38.717401+00:00"
   },
   {
     "symbol": "SUPRIYA",
@@ -1751,7 +1751,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.637402+00:00"
+    "fetched_at": "2026-12-28T23:02:38.719680+00:00"
   },
   {
     "symbol": "SWSOLAR",
@@ -1784,7 +1784,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.640056+00:00"
+    "fetched_at": "2026-12-28T23:02:38.721953+00:00"
   },
   {
     "symbol": "TARSONS",
@@ -1818,7 +1818,7 @@
       "RSI below 30: oversold condition"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.642618+00:00"
+    "fetched_at": "2026-12-28T23:02:38.724206+00:00"
   },
   {
     "symbol": "TIIL",
@@ -1832,7 +1832,7 @@
     "return_3m_pct": -9.332883,
     "return_6m_pct": 3.414524,
     "return_1y_pct": 24.831954,
-    "return_2y_pct": -9.79137,
+    "return_2y_pct": -9.791362,
     "sma20": 2785.080017,
     "sma50": 2732.428008,
     "sma200": 2648.403798,
@@ -1850,7 +1850,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.645234+00:00"
+    "fetched_at": "2026-12-28T23:02:38.726476+00:00"
   },
   {
     "symbol": "TMCV",
@@ -1883,7 +1883,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.647797+00:00"
+    "fetched_at": "2026-12-28T23:02:38.728645+00:00"
   },
   {
     "symbol": "TMPV",
@@ -1917,7 +1917,7 @@
       "52-week breakdown"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.650512+00:00"
+    "fetched_at": "2026-12-28T23:02:38.751868+00:00"
   },
   {
     "symbol": "TRANSWORLD",
@@ -1949,7 +1949,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.653115+00:00"
+    "fetched_at": "2026-12-28T23:02:38.754184+00:00"
   },
   {
     "symbol": "VIYASH",
@@ -1982,7 +1982,7 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.655708+00:00"
+    "fetched_at": "2026-12-28T23:02:38.756454+00:00"
   },
   {
     "symbol": "WCIL",
@@ -2015,6 +2015,6 @@
       "Price below 50 DMA"
     ],
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-25T19:04:38.658258+00:00"
+    "fetched_at": "2026-12-28T23:02:38.758656+00:00"
   }
 ]
