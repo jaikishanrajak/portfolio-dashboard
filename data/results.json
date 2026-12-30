@@ -32,7 +32,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:32.071874+00:00",
+    "fetched_at": "2026-12-30T23:37:18.190657+00:00",
     "quality_score": 61,
     "quality_label": "Mixed / stable"
   },
@@ -69,7 +69,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:32.072060+00:00",
+    "fetched_at": "2026-12-30T23:37:18.190793+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -106,7 +106,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:32.072148+00:00",
+    "fetched_at": "2026-12-30T23:37:18.190860+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -143,7 +143,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:32.073983+00:00",
+    "fetched_at": "2026-12-30T23:37:18.192316+00:00",
     "quality_score": 6,
     "quality_label": "Weakening"
   },
@@ -180,7 +180,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:32.072231+00:00",
+    "fetched_at": "2026-12-30T23:37:18.190926+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -217,7 +217,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:32.072288+00:00",
+    "fetched_at": "2026-12-30T23:37:18.190970+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -254,7 +254,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:32.074461+00:00",
+    "fetched_at": "2026-12-30T23:37:18.192694+00:00",
     "quality_score": 7,
     "quality_label": "Weakening"
   },
@@ -291,7 +291,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:32.074953+00:00",
+    "fetched_at": "2026-12-30T23:37:18.193022+00:00",
     "quality_score": 57,
     "quality_label": "Mixed / stable"
   },
@@ -328,7 +328,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:32.075406+00:00",
+    "fetched_at": "2026-12-30T23:37:18.193342+00:00",
     "quality_score": 39,
     "quality_label": "Weakening"
   },
@@ -365,7 +365,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:32.075632+00:00",
+    "fetched_at": "2026-12-30T23:37:18.193515+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -402,7 +402,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:30.762979+00:00",
+    "fetched_at": "2026-12-30T23:37:17.061537+00:00",
     "quality_score": 74,
     "quality_label": "Improving"
   },
@@ -439,7 +439,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:30.763171+00:00",
+    "fetched_at": "2026-12-30T23:37:17.061707+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -476,7 +476,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:30.763320+00:00",
+    "fetched_at": "2026-12-30T23:37:17.061833+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -513,7 +513,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:30.765289+00:00",
+    "fetched_at": "2026-12-30T23:37:17.063422+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -550,7 +550,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:30.763415+00:00",
+    "fetched_at": "2026-12-30T23:37:17.061905+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -587,7 +587,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:30.763495+00:00",
+    "fetched_at": "2026-12-30T23:37:17.061971+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -624,7 +624,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:30.763549+00:00",
+    "fetched_at": "2026-12-30T23:37:17.062017+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -661,7 +661,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:30.765764+00:00",
+    "fetched_at": "2026-12-30T23:37:17.063786+00:00",
     "quality_score": 89,
     "quality_label": "Improving"
   },
@@ -698,7 +698,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:30.766254+00:00",
+    "fetched_at": "2026-12-30T23:37:17.064133+00:00",
     "quality_score": 29,
     "quality_label": "Weakening"
   },
@@ -735,7 +735,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:30.766493+00:00",
+    "fetched_at": "2026-12-30T23:37:17.064307+00:00",
     "quality_score": 39,
     "quality_label": "Weakening"
   },
@@ -772,7 +772,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.211833+00:00",
+    "fetched_at": "2026-12-30T23:37:15.904213+00:00",
     "quality_score": 16,
     "quality_label": "Weakening"
   },
@@ -809,7 +809,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.212049+00:00",
+    "fetched_at": "2026-12-30T23:37:15.904375+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -846,7 +846,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.212228+00:00",
+    "fetched_at": "2026-12-30T23:37:15.904543+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -883,7 +883,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.214258+00:00",
+    "fetched_at": "2026-12-30T23:37:15.906144+00:00",
     "quality_score": 26,
     "quality_label": "Weakening"
   },
@@ -920,7 +920,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.212371+00:00",
+    "fetched_at": "2026-12-30T23:37:15.904666+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -957,7 +957,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.212450+00:00",
+    "fetched_at": "2026-12-30T23:37:15.904731+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -994,7 +994,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.212525+00:00",
+    "fetched_at": "2026-12-30T23:37:15.904793+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1031,7 +1031,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.212576+00:00",
+    "fetched_at": "2026-12-30T23:37:15.904836+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1068,7 +1068,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.214722+00:00",
+    "fetched_at": "2026-12-30T23:37:15.906516+00:00",
     "quality_score": 94,
     "quality_label": "Improving"
   },
@@ -1105,7 +1105,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.215204+00:00",
+    "fetched_at": "2026-12-30T23:37:15.906855+00:00",
     "quality_score": 5,
     "quality_label": "Weakening"
   },
@@ -1142,7 +1142,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:29.215438+00:00",
+    "fetched_at": "2026-12-30T23:37:15.907026+00:00",
     "quality_score": 62,
     "quality_label": "Mixed / stable"
   },
@@ -1179,7 +1179,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.376204+00:00",
+    "fetched_at": "2026-12-30T23:37:14.792832+00:00",
     "quality_score": 66,
     "quality_label": "Mixed / stable"
   },
@@ -1216,7 +1216,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.376395+00:00",
+    "fetched_at": "2026-12-30T23:37:14.792995+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1253,7 +1253,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.376572+00:00",
+    "fetched_at": "2026-12-30T23:37:14.793143+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1290,7 +1290,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.378868+00:00",
+    "fetched_at": "2026-12-30T23:37:14.794930+00:00",
     "quality_score": 37,
     "quality_label": "Weakening"
   },
@@ -1327,7 +1327,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.376718+00:00",
+    "fetched_at": "2026-12-30T23:37:14.793262+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1364,7 +1364,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.376797+00:00",
+    "fetched_at": "2026-12-30T23:37:14.793325+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1401,7 +1401,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.376872+00:00",
+    "fetched_at": "2026-12-30T23:37:14.793386+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1438,7 +1438,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.376944+00:00",
+    "fetched_at": "2026-12-30T23:37:14.793443+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1475,7 +1475,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.379390+00:00",
+    "fetched_at": "2026-12-30T23:37:14.795272+00:00",
     "quality_score": 44,
     "quality_label": "Mixed / stable"
   },
@@ -1512,7 +1512,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.379856+00:00",
+    "fetched_at": "2026-12-30T23:37:14.795634+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -1549,7 +1549,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.380386+00:00",
+    "fetched_at": "2026-12-30T23:37:14.795970+00:00",
     "quality_score": 73,
     "quality_label": "Improving"
   },
@@ -1586,7 +1586,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:27.380620+00:00",
+    "fetched_at": "2026-12-30T23:37:14.796132+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1623,7 +1623,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:25.604284+00:00",
+    "fetched_at": "2026-12-30T23:37:13.636054+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -1660,7 +1660,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:25.604475+00:00",
+    "fetched_at": "2026-12-30T23:37:13.636225+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1697,7 +1697,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:25.604626+00:00",
+    "fetched_at": "2026-12-30T23:37:13.636354+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1734,7 +1734,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:25.606506+00:00",
+    "fetched_at": "2026-12-30T23:37:13.637864+00:00",
     "quality_score": 94,
     "quality_label": "Improving"
   },
@@ -1771,7 +1771,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:25.604708+00:00",
+    "fetched_at": "2026-12-30T23:37:13.636438+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1808,7 +1808,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:25.604786+00:00",
+    "fetched_at": "2026-12-30T23:37:13.636504+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1845,7 +1845,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:25.604840+00:00",
+    "fetched_at": "2026-12-30T23:37:13.636549+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -1882,7 +1882,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:25.606934+00:00",
+    "fetched_at": "2026-12-30T23:37:13.638153+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -1919,7 +1919,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:25.607144+00:00",
+    "fetched_at": "2026-12-30T23:37:13.638296+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -1956,7 +1956,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.943164+00:00",
+    "fetched_at": "2026-12-30T23:37:12.569673+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -1993,7 +1993,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.943417+00:00",
+    "fetched_at": "2026-12-30T23:37:12.569830+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2030,7 +2030,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.943654+00:00",
+    "fetched_at": "2026-12-30T23:37:12.569968+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2067,7 +2067,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.946969+00:00",
+    "fetched_at": "2026-12-30T23:37:12.571464+00:00",
     "quality_score": 93,
     "quality_label": "Improving"
   },
@@ -2104,7 +2104,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.943920+00:00",
+    "fetched_at": "2026-12-30T23:37:12.570082+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2141,7 +2141,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.944055+00:00",
+    "fetched_at": "2026-12-30T23:37:12.570141+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2178,7 +2178,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.944181+00:00",
+    "fetched_at": "2026-12-30T23:37:12.570198+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2215,7 +2215,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.944273+00:00",
+    "fetched_at": "2026-12-30T23:37:12.570239+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2252,7 +2252,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.947469+00:00",
+    "fetched_at": "2026-12-30T23:37:12.571793+00:00",
     "quality_score": 57,
     "quality_label": "Mixed / stable"
   },
@@ -2289,7 +2289,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.947962+00:00",
+    "fetched_at": "2026-12-30T23:37:12.572110+00:00",
     "quality_score": 70,
     "quality_label": "Improving"
   },
@@ -2326,7 +2326,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.948419+00:00",
+    "fetched_at": "2026-12-30T23:37:12.572439+00:00",
     "quality_score": 63,
     "quality_label": "Mixed / stable"
   },
@@ -2363,7 +2363,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:23.948685+00:00",
+    "fetched_at": "2026-12-30T23:37:12.572596+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2400,7 +2400,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:22.382163+00:00",
+    "fetched_at": "2026-12-30T23:37:11.432990+00:00",
     "quality_score": 42,
     "quality_label": "Mixed / stable"
   },
@@ -2437,7 +2437,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:22.382330+00:00",
+    "fetched_at": "2026-12-30T23:37:11.433135+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2474,7 +2474,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:22.382417+00:00",
+    "fetched_at": "2026-12-30T23:37:11.433203+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2511,7 +2511,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:22.384301+00:00",
+    "fetched_at": "2026-12-30T23:37:11.434632+00:00",
     "quality_score": 46,
     "quality_label": "Mixed / stable"
   },
@@ -2548,7 +2548,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:22.382502+00:00",
+    "fetched_at": "2026-12-30T23:37:11.433269+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2585,7 +2585,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:22.382559+00:00",
+    "fetched_at": "2026-12-30T23:37:11.433315+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2622,7 +2622,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:22.384785+00:00",
+    "fetched_at": "2026-12-30T23:37:11.434981+00:00",
     "quality_score": 54,
     "quality_label": "Mixed / stable"
   },
@@ -2659,7 +2659,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:22.385279+00:00",
+    "fetched_at": "2026-12-30T23:37:11.435310+00:00",
     "quality_score": 39,
     "quality_label": "Weakening"
   },
@@ -2696,7 +2696,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:22.385733+00:00",
+    "fetched_at": "2026-12-30T23:37:11.435638+00:00",
     "quality_score": 57,
     "quality_label": "Mixed / stable"
   },
@@ -2733,7 +2733,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:22.385984+00:00",
+    "fetched_at": "2026-12-30T23:37:11.435795+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2770,7 +2770,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.091647+00:00",
+    "fetched_at": "2026-12-30T23:37:10.410284+00:00",
     "quality_score": 42,
     "quality_label": "Mixed / stable"
   },
@@ -2807,7 +2807,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.091838+00:00",
+    "fetched_at": "2026-12-30T23:37:10.410459+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -2844,7 +2844,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.092010+00:00",
+    "fetched_at": "2026-12-30T23:37:10.410578+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2881,7 +2881,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.093934+00:00",
+    "fetched_at": "2026-12-30T23:37:10.412009+00:00",
     "quality_score": 37,
     "quality_label": "Weakening"
   },
@@ -2918,7 +2918,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.092094+00:00",
+    "fetched_at": "2026-12-30T23:37:10.410642+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2955,7 +2955,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.092173+00:00",
+    "fetched_at": "2026-12-30T23:37:10.410708+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -2992,7 +2992,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.092229+00:00",
+    "fetched_at": "2026-12-30T23:37:10.410752+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3029,7 +3029,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.094437+00:00",
+    "fetched_at": "2026-12-30T23:37:10.412339+00:00",
     "quality_score": 79,
     "quality_label": "Improving"
   },
@@ -3066,7 +3066,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.094894+00:00",
+    "fetched_at": "2026-12-30T23:37:10.412684+00:00",
     "quality_score": 76,
     "quality_label": "Improving"
   },
@@ -3103,7 +3103,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.095390+00:00",
+    "fetched_at": "2026-12-30T23:37:10.413003+00:00",
     "quality_score": 40,
     "quality_label": "Mixed / stable"
   },
@@ -3140,7 +3140,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:21.095618+00:00",
+    "fetched_at": "2026-12-30T23:37:10.413161+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3177,7 +3177,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:19.519658+00:00",
+    "fetched_at": "2026-12-30T23:37:09.373258+00:00",
     "quality_score": 27,
     "quality_label": "Weakening"
   },
@@ -3214,7 +3214,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:19.519822+00:00",
+    "fetched_at": "2026-12-30T23:37:09.373419+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3251,7 +3251,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:19.519922+00:00",
+    "fetched_at": "2026-12-30T23:37:09.373491+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3288,7 +3288,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:19.521696+00:00",
+    "fetched_at": "2026-12-30T23:37:09.374909+00:00",
     "quality_score": 80,
     "quality_label": "Improving"
   },
@@ -3325,7 +3325,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:19.520012+00:00",
+    "fetched_at": "2026-12-30T23:37:09.373561+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3362,7 +3362,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:19.520070+00:00",
+    "fetched_at": "2026-12-30T23:37:09.373608+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3399,7 +3399,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:19.522200+00:00",
+    "fetched_at": "2026-12-30T23:37:09.375264+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -3436,7 +3436,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:19.522663+00:00",
+    "fetched_at": "2026-12-30T23:37:09.375627+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -3473,7 +3473,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:19.523143+00:00",
+    "fetched_at": "2026-12-30T23:37:09.375967+00:00",
     "quality_score": 57,
     "quality_label": "Mixed / stable"
   },
@@ -3510,7 +3510,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:19.523370+00:00",
+    "fetched_at": "2026-12-30T23:37:09.376137+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3547,7 +3547,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.958831+00:00",
+    "fetched_at": "2026-12-30T23:37:08.296428+00:00",
     "quality_score": 56,
     "quality_label": "Mixed / stable"
   },
@@ -3584,7 +3584,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.959049+00:00",
+    "fetched_at": "2026-12-30T23:37:08.296595+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -3621,7 +3621,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.959230+00:00",
+    "fetched_at": "2026-12-30T23:37:08.296739+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3658,7 +3658,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.961363+00:00",
+    "fetched_at": "2026-12-30T23:37:08.298419+00:00",
     "quality_score": 70,
     "quality_label": "Improving"
   },
@@ -3695,7 +3695,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.959376+00:00",
+    "fetched_at": "2026-12-30T23:37:08.296854+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3732,7 +3732,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.959456+00:00",
+    "fetched_at": "2026-12-30T23:37:08.296917+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3769,7 +3769,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.959535+00:00",
+    "fetched_at": "2026-12-30T23:37:08.296978+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3806,7 +3806,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.959587+00:00",
+    "fetched_at": "2026-12-30T23:37:08.297037+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3843,7 +3843,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.961852+00:00",
+    "fetched_at": "2026-12-30T23:37:08.298755+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -3880,7 +3880,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.962352+00:00",
+    "fetched_at": "2026-12-30T23:37:08.299080+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -3917,7 +3917,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.962808+00:00",
+    "fetched_at": "2026-12-30T23:37:08.299412+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -3954,7 +3954,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:17.963055+00:00",
+    "fetched_at": "2026-12-30T23:37:08.299576+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -3991,7 +3991,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:16.325150+00:00",
+    "fetched_at": "2026-12-30T23:37:07.255004+00:00",
     "quality_score": 74,
     "quality_label": "Improving"
   },
@@ -4028,7 +4028,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:16.325312+00:00",
+    "fetched_at": "2026-12-30T23:37:07.255146+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4065,7 +4065,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:16.325396+00:00",
+    "fetched_at": "2026-12-30T23:37:07.255217+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4102,7 +4102,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:16.327265+00:00",
+    "fetched_at": "2026-12-30T23:37:07.256687+00:00",
     "quality_score": 80,
     "quality_label": "Improving"
   },
@@ -4139,7 +4139,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:16.325478+00:00",
+    "fetched_at": "2026-12-30T23:37:07.255284+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4176,7 +4176,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:16.325533+00:00",
+    "fetched_at": "2026-12-30T23:37:07.255331+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4213,7 +4213,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:16.327723+00:00",
+    "fetched_at": "2026-12-30T23:37:07.257010+00:00",
     "quality_score": 90,
     "quality_label": "Improving"
   },
@@ -4250,7 +4250,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:16.328196+00:00",
+    "fetched_at": "2026-12-30T23:37:07.257330+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -4287,7 +4287,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:16.328425+00:00",
+    "fetched_at": "2026-12-30T23:37:07.257501+00:00",
     "quality_score": 63,
     "quality_label": "Mixed / stable"
   },
@@ -4324,7 +4324,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.651824+00:00",
+    "fetched_at": "2026-12-30T23:37:06.156056+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -4361,7 +4361,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.652041+00:00",
+    "fetched_at": "2026-12-30T23:37:06.156220+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -4398,7 +4398,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.652222+00:00",
+    "fetched_at": "2026-12-30T23:37:06.156369+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4435,7 +4435,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.654313+00:00",
+    "fetched_at": "2026-12-30T23:37:06.158048+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -4472,7 +4472,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.652368+00:00",
+    "fetched_at": "2026-12-30T23:37:06.156507+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4509,7 +4509,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.652448+00:00",
+    "fetched_at": "2026-12-30T23:37:06.156574+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4546,7 +4546,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.652525+00:00",
+    "fetched_at": "2026-12-30T23:37:06.156638+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4583,7 +4583,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.652579+00:00",
+    "fetched_at": "2026-12-30T23:37:06.156684+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4620,7 +4620,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.654798+00:00",
+    "fetched_at": "2026-12-30T23:37:06.158408+00:00",
     "quality_score": 89,
     "quality_label": "Improving"
   },
@@ -4657,7 +4657,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.655293+00:00",
+    "fetched_at": "2026-12-30T23:37:06.158755+00:00",
     "quality_score": 70,
     "quality_label": "Improving"
   },
@@ -4694,7 +4694,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:14.655534+00:00",
+    "fetched_at": "2026-12-30T23:37:06.158925+00:00",
     "quality_score": 63,
     "quality_label": "Mixed / stable"
   },
@@ -4731,7 +4731,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.878019+00:00",
+    "fetched_at": "2026-12-30T23:37:04.986700+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -4768,7 +4768,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.878210+00:00",
+    "fetched_at": "2026-12-30T23:37:04.986861+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -4805,7 +4805,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.878386+00:00",
+    "fetched_at": "2026-12-30T23:37:04.987006+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4842,7 +4842,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.880479+00:00",
+    "fetched_at": "2026-12-30T23:37:04.988644+00:00",
     "quality_score": 93,
     "quality_label": "Improving"
   },
@@ -4879,7 +4879,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.878530+00:00",
+    "fetched_at": "2026-12-30T23:37:04.987122+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4916,7 +4916,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.878609+00:00",
+    "fetched_at": "2026-12-30T23:37:04.987186+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4953,7 +4953,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.878684+00:00",
+    "fetched_at": "2026-12-30T23:37:04.987246+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -4990,7 +4990,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.878736+00:00",
+    "fetched_at": "2026-12-30T23:37:04.987288+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5027,7 +5027,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.880967+00:00",
+    "fetched_at": "2026-12-30T23:37:04.988979+00:00",
     "quality_score": 93,
     "quality_label": "Improving"
   },
@@ -5064,7 +5064,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.881438+00:00",
+    "fetched_at": "2026-12-30T23:37:04.989298+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -5101,7 +5101,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.881884+00:00",
+    "fetched_at": "2026-12-30T23:37:04.989630+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -5138,7 +5138,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:12.882132+00:00",
+    "fetched_at": "2026-12-30T23:37:04.989788+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5175,7 +5175,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.738095+00:00",
+    "fetched_at": "2026-12-30T23:37:03.356409+00:00",
     "quality_score": 42,
     "quality_label": "Mixed / stable"
   },
@@ -5212,7 +5212,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.738290+00:00",
+    "fetched_at": "2026-12-30T23:37:03.356582+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -5249,7 +5249,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.738439+00:00",
+    "fetched_at": "2026-12-30T23:37:03.356717+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5286,7 +5286,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.740365+00:00",
+    "fetched_at": "2026-12-30T23:37:03.358307+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -5323,7 +5323,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.738520+00:00",
+    "fetched_at": "2026-12-30T23:37:03.356793+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5360,7 +5360,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.738599+00:00",
+    "fetched_at": "2026-12-30T23:37:03.356862+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5397,7 +5397,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.738656+00:00",
+    "fetched_at": "2026-12-30T23:37:03.356910+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5434,7 +5434,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.740828+00:00",
+    "fetched_at": "2026-12-30T23:37:03.358679+00:00",
     "quality_score": 54,
     "quality_label": "Mixed / stable"
   },
@@ -5471,7 +5471,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.741312+00:00",
+    "fetched_at": "2026-12-30T23:37:03.359028+00:00",
     "quality_score": 95,
     "quality_label": "Improving"
   },
@@ -5508,7 +5508,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.741757+00:00",
+    "fetched_at": "2026-12-30T23:37:03.359369+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -5545,7 +5545,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:10.742001+00:00",
+    "fetched_at": "2026-12-30T23:37:03.359551+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5582,7 +5582,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.904760+00:00",
+    "fetched_at": "2026-12-30T23:37:02.297922+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -5619,7 +5619,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.904969+00:00",
+    "fetched_at": "2026-12-30T23:37:02.298085+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -5656,7 +5656,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.905142+00:00",
+    "fetched_at": "2026-12-30T23:37:02.298231+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5693,7 +5693,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.906824+00:00",
+    "fetched_at": "2026-12-30T23:37:02.300213+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -5730,7 +5730,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.905281+00:00",
+    "fetched_at": "2026-12-30T23:37:02.298349+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5767,7 +5767,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.905366+00:00",
+    "fetched_at": "2026-12-30T23:37:02.298434+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5804,7 +5804,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.905443+00:00",
+    "fetched_at": "2026-12-30T23:37:02.298519+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5841,7 +5841,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.905494+00:00",
+    "fetched_at": "2026-12-30T23:37:02.298563+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5878,7 +5878,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.906965+00:00",
+    "fetched_at": "2026-12-30T23:37:02.300357+00:00",
     "quality_score": 32,
     "quality_label": "Weakening"
   },
@@ -5915,7 +5915,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.907084+00:00",
+    "fetched_at": "2026-12-30T23:37:02.300510+00:00",
     "quality_score": 92,
     "quality_label": "Improving"
   },
@@ -5952,7 +5952,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.907185+00:00",
+    "fetched_at": "2026-12-30T23:37:02.300638+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -5989,7 +5989,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:08.907235+00:00",
+    "fetched_at": "2026-12-30T23:37:02.300703+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6026,7 +6026,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.383950+00:00",
+    "fetched_at": "2026-12-30T23:37:01.349664+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6063,7 +6063,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.384146+00:00",
+    "fetched_at": "2026-12-30T23:37:01.349827+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -6100,7 +6100,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.384295+00:00",
+    "fetched_at": "2026-12-30T23:37:01.349952+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6137,7 +6137,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.386246+00:00",
+    "fetched_at": "2026-12-30T23:37:01.351346+00:00",
     "quality_score": 48,
     "quality_label": "Mixed / stable"
   },
@@ -6174,7 +6174,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.384378+00:00",
+    "fetched_at": "2026-12-30T23:37:01.350020+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6211,7 +6211,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.384458+00:00",
+    "fetched_at": "2026-12-30T23:37:01.350085+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6248,7 +6248,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.384513+00:00",
+    "fetched_at": "2026-12-30T23:37:01.350130+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6285,7 +6285,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.386713+00:00",
+    "fetched_at": "2026-12-30T23:37:01.351768+00:00",
     "quality_score": 38,
     "quality_label": "Weakening"
   },
@@ -6322,7 +6322,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.387263+00:00",
+    "fetched_at": "2026-12-30T23:37:01.352105+00:00",
     "quality_score": 6,
     "quality_label": "Weakening"
   },
@@ -6359,7 +6359,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.387704+00:00",
+    "fetched_at": "2026-12-30T23:37:01.352466+00:00",
     "quality_score": 30,
     "quality_label": "Weakening"
   },
@@ -6396,7 +6396,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:07.387960+00:00",
+    "fetched_at": "2026-12-30T23:37:01.352637+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6433,7 +6433,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.994435+00:00",
+    "fetched_at": "2026-12-30T23:37:00.359328+00:00",
     "quality_score": 42,
     "quality_label": "Mixed / stable"
   },
@@ -6470,7 +6470,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.994630+00:00",
+    "fetched_at": "2026-12-30T23:37:00.359520+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6507,7 +6507,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.994808+00:00",
+    "fetched_at": "2026-12-30T23:37:00.359670+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6544,7 +6544,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.996937+00:00",
+    "fetched_at": "2026-12-30T23:37:00.361298+00:00",
     "quality_score": 26,
     "quality_label": "Weakening"
   },
@@ -6581,7 +6581,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.994974+00:00",
+    "fetched_at": "2026-12-30T23:37:00.359797+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6618,7 +6618,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.995057+00:00",
+    "fetched_at": "2026-12-30T23:37:00.359863+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6655,7 +6655,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.995132+00:00",
+    "fetched_at": "2026-12-30T23:37:00.359925+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6692,7 +6692,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.995185+00:00",
+    "fetched_at": "2026-12-30T23:37:00.359969+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6729,7 +6729,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.997422+00:00",
+    "fetched_at": "2026-12-30T23:37:00.361660+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -6766,7 +6766,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.997882+00:00",
+    "fetched_at": "2026-12-30T23:37:00.361995+00:00",
     "quality_score": 74,
     "quality_label": "Improving"
   },
@@ -6803,7 +6803,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.998385+00:00",
+    "fetched_at": "2026-12-30T23:37:00.362322+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -6840,7 +6840,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:05.998618+00:00",
+    "fetched_at": "2026-12-30T23:37:00.362500+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6877,7 +6877,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.243709+00:00",
+    "fetched_at": "2026-12-30T23:36:58.898723+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -6914,7 +6914,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.243919+00:00",
+    "fetched_at": "2026-12-30T23:36:58.898891+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -6951,7 +6951,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.244078+00:00",
+    "fetched_at": "2026-12-30T23:36:58.899020+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -6988,7 +6988,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.245979+00:00",
+    "fetched_at": "2026-12-30T23:36:58.900543+00:00",
     "quality_score": 93,
     "quality_label": "Improving"
   },
@@ -7025,7 +7025,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.244163+00:00",
+    "fetched_at": "2026-12-30T23:36:58.899087+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7062,7 +7062,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.244242+00:00",
+    "fetched_at": "2026-12-30T23:36:58.899153+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7099,7 +7099,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.244298+00:00",
+    "fetched_at": "2026-12-30T23:36:58.899198+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7136,7 +7136,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.246461+00:00",
+    "fetched_at": "2026-12-30T23:36:58.900895+00:00",
     "quality_score": 86,
     "quality_label": "Improving"
   },
@@ -7173,7 +7173,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.246960+00:00",
+    "fetched_at": "2026-12-30T23:36:58.901237+00:00",
     "quality_score": 89,
     "quality_label": "Improving"
   },
@@ -7210,7 +7210,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.247421+00:00",
+    "fetched_at": "2026-12-30T23:36:58.901588+00:00",
     "quality_score": 62,
     "quality_label": "Mixed / stable"
   },
@@ -7247,7 +7247,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:04.247646+00:00",
+    "fetched_at": "2026-12-30T23:36:58.901756+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7284,7 +7284,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:02.814849+00:00",
+    "fetched_at": "2026-12-30T23:36:57.914106+00:00",
     "quality_score": 58,
     "quality_label": "Mixed / stable"
   },
@@ -7321,7 +7321,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:02.815034+00:00",
+    "fetched_at": "2026-12-30T23:36:57.914247+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7358,7 +7358,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:02.815120+00:00",
+    "fetched_at": "2026-12-30T23:36:57.914316+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7395,7 +7395,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:02.816957+00:00",
+    "fetched_at": "2026-12-30T23:36:57.915766+00:00",
     "quality_score": 85,
     "quality_label": "Improving"
   },
@@ -7432,7 +7432,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:02.815227+00:00",
+    "fetched_at": "2026-12-30T23:36:57.914384+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7469,7 +7469,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:02.815290+00:00",
+    "fetched_at": "2026-12-30T23:36:57.914448+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7506,7 +7506,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:02.817429+00:00",
+    "fetched_at": "2026-12-30T23:36:57.916114+00:00",
     "quality_score": 52,
     "quality_label": "Mixed / stable"
   },
@@ -7543,7 +7543,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:02.817886+00:00",
+    "fetched_at": "2026-12-30T23:36:57.916470+00:00",
     "quality_score": 84,
     "quality_label": "Improving"
   },
@@ -7580,7 +7580,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:02.818366+00:00",
+    "fetched_at": "2026-12-30T23:36:57.916803+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -7617,7 +7617,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:02.818591+00:00",
+    "fetched_at": "2026-12-30T23:36:57.916967+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7654,7 +7654,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.257615+00:00",
+    "fetched_at": "2026-12-30T23:36:56.899982+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -7691,7 +7691,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.257808+00:00",
+    "fetched_at": "2026-12-30T23:36:56.900145+00:00",
     "quality_score": 59,
     "quality_label": "Mixed / stable"
   },
@@ -7728,7 +7728,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.258004+00:00",
+    "fetched_at": "2026-12-30T23:36:56.900294+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7765,7 +7765,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.260102+00:00",
+    "fetched_at": "2026-12-30T23:36:56.901958+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -7802,7 +7802,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.258148+00:00",
+    "fetched_at": "2026-12-30T23:36:56.900431+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7839,7 +7839,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.258227+00:00",
+    "fetched_at": "2026-12-30T23:36:56.900502+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7876,7 +7876,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.258304+00:00",
+    "fetched_at": "2026-12-30T23:36:56.900569+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7913,7 +7913,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.258356+00:00",
+    "fetched_at": "2026-12-30T23:36:56.900613+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -7950,7 +7950,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.260577+00:00",
+    "fetched_at": "2026-12-30T23:36:56.902305+00:00",
     "quality_score": 39,
     "quality_label": "Weakening"
   },
@@ -7987,7 +7987,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.261073+00:00",
+    "fetched_at": "2026-12-30T23:36:56.902665+00:00",
     "quality_score": 63,
     "quality_label": "Mixed / stable"
   },
@@ -8024,7 +8024,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.261528+00:00",
+    "fetched_at": "2026-12-30T23:36:56.903009+00:00",
     "quality_score": 55,
     "quality_label": "Mixed / stable"
   },
@@ -8061,7 +8061,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:31:01.261754+00:00",
+    "fetched_at": "2026-12-30T23:36:56.903174+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8098,7 +8098,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.651113+00:00",
+    "fetched_at": "2026-12-30T23:36:56.084210+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -8135,7 +8135,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.651308+00:00",
+    "fetched_at": "2026-12-30T23:36:56.084377+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -8172,7 +8172,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.651484+00:00",
+    "fetched_at": "2026-12-30T23:36:56.084545+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8209,7 +8209,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.651628+00:00",
+    "fetched_at": "2026-12-30T23:36:56.084669+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8246,7 +8246,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.653576+00:00",
+    "fetched_at": "2026-12-30T23:36:56.086189+00:00",
     "quality_score": 81,
     "quality_label": "Improving"
   },
@@ -8283,7 +8283,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.651707+00:00",
+    "fetched_at": "2026-12-30T23:36:56.084736+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8320,7 +8320,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.651782+00:00",
+    "fetched_at": "2026-12-30T23:36:56.084801+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8357,7 +8357,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.651836+00:00",
+    "fetched_at": "2026-12-30T23:36:56.084845+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8394,7 +8394,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.654083+00:00",
+    "fetched_at": "2026-12-30T23:36:56.086558+00:00",
     "quality_score": 26,
     "quality_label": "Weakening"
   },
@@ -8431,7 +8431,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.654543+00:00",
+    "fetched_at": "2026-12-30T23:36:56.086898+00:00",
     "quality_score": 26,
     "quality_label": "Weakening"
   },
@@ -8468,7 +8468,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.655007+00:00",
+    "fetched_at": "2026-12-30T23:36:56.087230+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -8505,7 +8505,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:59.655234+00:00",
+    "fetched_at": "2026-12-30T23:36:56.087404+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8542,7 +8542,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.037935+00:00",
+    "fetched_at": "2026-12-30T23:36:54.945965+00:00",
     "quality_score": 42,
     "quality_label": "Mixed / stable"
   },
@@ -8579,7 +8579,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.038134+00:00",
+    "fetched_at": "2026-12-30T23:36:54.946132+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -8616,7 +8616,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.038312+00:00",
+    "fetched_at": "2026-12-30T23:36:54.946286+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8653,7 +8653,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.040389+00:00",
+    "fetched_at": "2026-12-30T23:36:54.948062+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -8690,7 +8690,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.038475+00:00",
+    "fetched_at": "2026-12-30T23:36:54.946437+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8727,7 +8727,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.038554+00:00",
+    "fetched_at": "2026-12-30T23:36:54.946505+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8764,7 +8764,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.038631+00:00",
+    "fetched_at": "2026-12-30T23:36:54.946570+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8801,7 +8801,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.038684+00:00",
+    "fetched_at": "2026-12-30T23:36:54.946625+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8838,7 +8838,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.040868+00:00",
+    "fetched_at": "2026-12-30T23:36:54.948429+00:00",
     "quality_score": 30,
     "quality_label": "Weakening"
   },
@@ -8875,7 +8875,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.041364+00:00",
+    "fetched_at": "2026-12-30T23:36:54.948770+00:00",
     "quality_score": 6,
     "quality_label": "Weakening"
   },
@@ -8912,7 +8912,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.041819+00:00",
+    "fetched_at": "2026-12-30T23:36:54.949106+00:00",
     "quality_score": 22,
     "quality_label": "Weakening"
   },
@@ -8949,7 +8949,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:58.042070+00:00",
+    "fetched_at": "2026-12-30T23:36:54.949270+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -8986,7 +8986,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.537347+00:00",
+    "fetched_at": "2026-12-30T23:36:52.451367+00:00",
     "quality_score": 72,
     "quality_label": "Improving"
   },
@@ -9023,7 +9023,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.537538+00:00",
+    "fetched_at": "2026-12-30T23:36:52.451547+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -9060,7 +9060,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.537715+00:00",
+    "fetched_at": "2026-12-30T23:36:52.451694+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9097,7 +9097,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.539788+00:00",
+    "fetched_at": "2026-12-30T23:36:52.453275+00:00",
     "quality_score": 86,
     "quality_label": "Improving"
   },
@@ -9134,7 +9134,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.537859+00:00",
+    "fetched_at": "2026-12-30T23:36:52.451814+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9171,7 +9171,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.537959+00:00",
+    "fetched_at": "2026-12-30T23:36:52.451878+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9208,7 +9208,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.538038+00:00",
+    "fetched_at": "2026-12-30T23:36:52.451942+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9245,7 +9245,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.538091+00:00",
+    "fetched_at": "2026-12-30T23:36:52.451983+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9282,7 +9282,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.540292+00:00",
+    "fetched_at": "2026-12-30T23:36:52.453645+00:00",
     "quality_score": 58,
     "quality_label": "Mixed / stable"
   },
@@ -9319,7 +9319,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.540757+00:00",
+    "fetched_at": "2026-12-30T23:36:52.453974+00:00",
     "quality_score": 76,
     "quality_label": "Improving"
   },
@@ -9356,7 +9356,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:54.541016+00:00",
+    "fetched_at": "2026-12-30T23:36:52.454138+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -9393,7 +9393,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.085871+00:00",
+    "fetched_at": "2026-12-30T23:36:51.674777+00:00",
     "quality_score": 59,
     "quality_label": "Mixed / stable"
   },
@@ -9430,7 +9430,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.086083+00:00",
+    "fetched_at": "2026-12-30T23:36:51.674939+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -9467,7 +9467,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.086235+00:00",
+    "fetched_at": "2026-12-30T23:36:51.675061+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9504,7 +9504,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.088141+00:00",
+    "fetched_at": "2026-12-30T23:36:51.676503+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -9541,7 +9541,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.086319+00:00",
+    "fetched_at": "2026-12-30T23:36:51.675128+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9578,7 +9578,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.086398+00:00",
+    "fetched_at": "2026-12-30T23:36:51.675191+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9615,7 +9615,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.086452+00:00",
+    "fetched_at": "2026-12-30T23:36:51.675235+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9652,7 +9652,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.088611+00:00",
+    "fetched_at": "2026-12-30T23:36:51.676833+00:00",
     "quality_score": 74,
     "quality_label": "Improving"
   },
@@ -9689,7 +9689,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.089103+00:00",
+    "fetched_at": "2026-12-30T23:36:51.677156+00:00",
     "quality_score": 47,
     "quality_label": "Mixed / stable"
   },
@@ -9726,7 +9726,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.089551+00:00",
+    "fetched_at": "2026-12-30T23:36:51.677485+00:00",
     "quality_score": 39,
     "quality_label": "Weakening"
   },
@@ -9763,7 +9763,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:53.089774+00:00",
+    "fetched_at": "2026-12-30T23:36:51.677642+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9800,7 +9800,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:51.377632+00:00",
+    "fetched_at": "2026-12-30T23:36:50.731547+00:00",
     "quality_score": 81,
     "quality_label": "Improving"
   },
@@ -9837,7 +9837,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:51.377798+00:00",
+    "fetched_at": "2026-12-30T23:36:50.731685+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9874,7 +9874,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:51.377884+00:00",
+    "fetched_at": "2026-12-30T23:36:50.731753+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9911,7 +9911,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:51.379748+00:00",
+    "fetched_at": "2026-12-30T23:36:50.733129+00:00",
     "quality_score": 38,
     "quality_label": "Weakening"
   },
@@ -9948,7 +9948,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:51.377986+00:00",
+    "fetched_at": "2026-12-30T23:36:50.731818+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -9985,7 +9985,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:51.378046+00:00",
+    "fetched_at": "2026-12-30T23:36:50.731862+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10022,7 +10022,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:51.380240+00:00",
+    "fetched_at": "2026-12-30T23:36:50.733477+00:00",
     "quality_score": 44,
     "quality_label": "Mixed / stable"
   },
@@ -10059,7 +10059,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:51.380702+00:00",
+    "fetched_at": "2026-12-30T23:36:50.733807+00:00",
     "quality_score": 70,
     "quality_label": "Improving"
   },
@@ -10096,7 +10096,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:51.381169+00:00",
+    "fetched_at": "2026-12-30T23:36:50.734130+00:00",
     "quality_score": 22,
     "quality_label": "Weakening"
   },
@@ -10133,7 +10133,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:51.381391+00:00",
+    "fetched_at": "2026-12-30T23:36:50.734290+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10170,7 +10170,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:47.710623+00:00",
+    "fetched_at": "2026-12-30T23:36:48.073704+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -10207,7 +10207,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:47.710812+00:00",
+    "fetched_at": "2026-12-30T23:36:48.073865+00:00",
     "quality_score": 59,
     "quality_label": "Mixed / stable"
   },
@@ -10244,7 +10244,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:47.710983+00:00",
+    "fetched_at": "2026-12-30T23:36:48.073988+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10281,7 +10281,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:47.712920+00:00",
+    "fetched_at": "2026-12-30T23:36:48.075530+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -10318,7 +10318,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:47.711066+00:00",
+    "fetched_at": "2026-12-30T23:36:48.074057+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10355,7 +10355,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:47.711145+00:00",
+    "fetched_at": "2026-12-30T23:36:48.074120+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10392,7 +10392,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:47.711200+00:00",
+    "fetched_at": "2026-12-30T23:36:48.074164+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10429,7 +10429,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:47.713401+00:00",
+    "fetched_at": "2026-12-30T23:36:48.075870+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -10466,7 +10466,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:47.713861+00:00",
+    "fetched_at": "2026-12-30T23:36:48.076203+00:00",
     "quality_score": 93,
     "quality_label": "Improving"
   },
@@ -10503,7 +10503,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:47.714128+00:00",
+    "fetched_at": "2026-12-30T23:36:48.076373+00:00",
     "quality_score": 73,
     "quality_label": "Improving"
   },
@@ -10540,7 +10540,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:46.265432+00:00",
+    "fetched_at": "2026-12-30T23:36:46.865633+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -10577,7 +10577,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:46.265605+00:00",
+    "fetched_at": "2026-12-30T23:36:46.865769+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10614,7 +10614,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:46.265690+00:00",
+    "fetched_at": "2026-12-30T23:36:46.865836+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10651,7 +10651,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:46.267475+00:00",
+    "fetched_at": "2026-12-30T23:36:46.867195+00:00",
     "quality_score": 39,
     "quality_label": "Weakening"
   },
@@ -10688,7 +10688,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:46.265772+00:00",
+    "fetched_at": "2026-12-30T23:36:46.865902+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10725,7 +10725,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:46.265831+00:00",
+    "fetched_at": "2026-12-30T23:36:46.865947+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10762,7 +10762,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:46.267970+00:00",
+    "fetched_at": "2026-12-30T23:36:46.867553+00:00",
     "quality_score": 34,
     "quality_label": "Weakening"
   },
@@ -10799,7 +10799,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:46.268448+00:00",
+    "fetched_at": "2026-12-30T23:36:46.867889+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -10836,7 +10836,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:46.268683+00:00",
+    "fetched_at": "2026-12-30T23:36:46.868054+00:00",
     "quality_score": 73,
     "quality_label": "Improving"
   },
@@ -10873,7 +10873,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:44.900750+00:00",
+    "fetched_at": "2026-12-30T23:36:45.923596+00:00",
     "quality_score": 16,
     "quality_label": "Weakening"
   },
@@ -10910,7 +10910,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:44.901267+00:00",
+    "fetched_at": "2026-12-30T23:36:45.923934+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10947,7 +10947,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:44.901358+00:00",
+    "fetched_at": "2026-12-30T23:36:45.924003+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -10984,7 +10984,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:44.903175+00:00",
+    "fetched_at": "2026-12-30T23:36:45.925369+00:00",
     "quality_score": 46,
     "quality_label": "Mixed / stable"
   },
@@ -11021,7 +11021,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:44.901441+00:00",
+    "fetched_at": "2026-12-30T23:36:45.924069+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11058,7 +11058,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:44.901498+00:00",
+    "fetched_at": "2026-12-30T23:36:45.924115+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11095,7 +11095,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:44.903646+00:00",
+    "fetched_at": "2026-12-30T23:36:45.925734+00:00",
     "quality_score": 70,
     "quality_label": "Improving"
   },
@@ -11132,7 +11132,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:44.904137+00:00",
+    "fetched_at": "2026-12-30T23:36:45.926064+00:00",
     "quality_score": 87,
     "quality_label": "Improving"
   },
@@ -11169,7 +11169,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:44.904612+00:00",
+    "fetched_at": "2026-12-30T23:36:45.926399+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -11206,7 +11206,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:44.904840+00:00",
+    "fetched_at": "2026-12-30T23:36:45.926565+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11243,7 +11243,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.307600+00:00",
+    "fetched_at": "2026-12-30T23:36:45.048223+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -11280,7 +11280,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.307792+00:00",
+    "fetched_at": "2026-12-30T23:36:45.048384+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -11317,7 +11317,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.308014+00:00",
+    "fetched_at": "2026-12-30T23:36:45.048546+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11354,7 +11354,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.310057+00:00",
+    "fetched_at": "2026-12-30T23:36:45.050127+00:00",
     "quality_score": 75,
     "quality_label": "Improving"
   },
@@ -11391,7 +11391,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.308160+00:00",
+    "fetched_at": "2026-12-30T23:36:45.048663+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11428,7 +11428,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.308238+00:00",
+    "fetched_at": "2026-12-30T23:36:45.048726+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11465,7 +11465,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.308314+00:00",
+    "fetched_at": "2026-12-30T23:36:45.048786+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11502,7 +11502,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.308365+00:00",
+    "fetched_at": "2026-12-30T23:36:45.048828+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11539,7 +11539,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.310538+00:00",
+    "fetched_at": "2026-12-30T23:36:45.050482+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -11576,7 +11576,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.311018+00:00",
+    "fetched_at": "2026-12-30T23:36:45.050815+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -11613,7 +11613,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.311464+00:00",
+    "fetched_at": "2026-12-30T23:36:45.051141+00:00",
     "quality_score": 73,
     "quality_label": "Improving"
   },
@@ -11650,7 +11650,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:43.311687+00:00",
+    "fetched_at": "2026-12-30T23:36:45.051300+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11687,7 +11687,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:41.760070+00:00",
+    "fetched_at": "2026-12-30T23:36:43.897191+00:00",
     "quality_score": 58,
     "quality_label": "Mixed / stable"
   },
@@ -11724,7 +11724,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:41.760234+00:00",
+    "fetched_at": "2026-12-30T23:36:43.897332+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11761,7 +11761,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:41.760320+00:00",
+    "fetched_at": "2026-12-30T23:36:43.897419+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11798,7 +11798,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:41.762231+00:00",
+    "fetched_at": "2026-12-30T23:36:43.898774+00:00",
     "quality_score": 57,
     "quality_label": "Mixed / stable"
   },
@@ -11835,7 +11835,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:41.760403+00:00",
+    "fetched_at": "2026-12-30T23:36:43.897490+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11872,7 +11872,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:41.760460+00:00",
+    "fetched_at": "2026-12-30T23:36:43.897535+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -11909,7 +11909,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:41.762709+00:00",
+    "fetched_at": "2026-12-30T23:36:43.899114+00:00",
     "quality_score": 40,
     "quality_label": "Mixed / stable"
   },
@@ -11946,7 +11946,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:41.763202+00:00",
+    "fetched_at": "2026-12-30T23:36:43.899459+00:00",
     "quality_score": 81,
     "quality_label": "Improving"
   },
@@ -11983,7 +11983,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:41.763654+00:00",
+    "fetched_at": "2026-12-30T23:36:43.899792+00:00",
     "quality_score": 55,
     "quality_label": "Mixed / stable"
   },
@@ -12020,7 +12020,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:41.763882+00:00",
+    "fetched_at": "2026-12-30T23:36:43.899957+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12057,7 +12057,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:40.298813+00:00",
+    "fetched_at": "2026-12-30T23:36:42.853752+00:00",
     "quality_score": 90,
     "quality_label": "Improving"
   },
@@ -12094,7 +12094,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:40.299009+00:00",
+    "fetched_at": "2026-12-30T23:36:42.853900+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12131,7 +12131,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:40.299106+00:00",
+    "fetched_at": "2026-12-30T23:36:42.853975+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12168,7 +12168,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:40.301081+00:00",
+    "fetched_at": "2026-12-30T23:36:42.855499+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -12205,7 +12205,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:40.299188+00:00",
+    "fetched_at": "2026-12-30T23:36:42.854046+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12242,7 +12242,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:40.299246+00:00",
+    "fetched_at": "2026-12-30T23:36:42.854094+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12279,7 +12279,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:40.301561+00:00",
+    "fetched_at": "2026-12-30T23:36:42.855862+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -12316,7 +12316,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:40.302076+00:00",
+    "fetched_at": "2026-12-30T23:36:42.856210+00:00",
     "quality_score": 91,
     "quality_label": "Improving"
   },
@@ -12353,7 +12353,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:40.302318+00:00",
+    "fetched_at": "2026-12-30T23:36:42.856385+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -12390,7 +12390,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.028117+00:00",
+    "fetched_at": "2026-12-30T23:36:41.436021+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -12427,7 +12427,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.028310+00:00",
+    "fetched_at": "2026-12-30T23:36:41.436185+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -12464,7 +12464,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.028462+00:00",
+    "fetched_at": "2026-12-30T23:36:41.436312+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12501,7 +12501,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.030430+00:00",
+    "fetched_at": "2026-12-30T23:36:41.437824+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -12538,7 +12538,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.028544+00:00",
+    "fetched_at": "2026-12-30T23:36:41.436381+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12575,7 +12575,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.028623+00:00",
+    "fetched_at": "2026-12-30T23:36:41.436465+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12612,7 +12612,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.028678+00:00",
+    "fetched_at": "2026-12-30T23:36:41.436511+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12649,7 +12649,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.030917+00:00",
+    "fetched_at": "2026-12-30T23:36:41.438169+00:00",
     "quality_score": 73,
     "quality_label": "Improving"
   },
@@ -12686,7 +12686,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.031392+00:00",
+    "fetched_at": "2026-12-30T23:36:41.438526+00:00",
     "quality_score": 26,
     "quality_label": "Weakening"
   },
@@ -12723,7 +12723,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.031841+00:00",
+    "fetched_at": "2026-12-30T23:36:41.438861+00:00",
     "quality_score": 52,
     "quality_label": "Mixed / stable"
   },
@@ -12760,7 +12760,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:38.032087+00:00",
+    "fetched_at": "2026-12-30T23:36:41.439023+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12797,7 +12797,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.682350+00:00",
+    "fetched_at": "2026-12-30T23:36:40.554336+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -12834,7 +12834,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.682516+00:00",
+    "fetched_at": "2026-12-30T23:36:40.554494+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -12871,7 +12871,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.682664+00:00",
+    "fetched_at": "2026-12-30T23:36:40.554619+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12908,7 +12908,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.684163+00:00",
+    "fetched_at": "2026-12-30T23:36:40.555756+00:00",
     "quality_score": 28,
     "quality_label": "Weakening"
   },
@@ -12945,7 +12945,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.682798+00:00",
+    "fetched_at": "2026-12-30T23:36:40.554721+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -12982,7 +12982,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.682861+00:00",
+    "fetched_at": "2026-12-30T23:36:40.554771+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13019,7 +13019,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.682942+00:00",
+    "fetched_at": "2026-12-30T23:36:40.554819+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13056,7 +13056,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.682991+00:00",
+    "fetched_at": "2026-12-30T23:36:40.554855+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13093,7 +13093,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.684256+00:00",
+    "fetched_at": "2026-12-30T23:36:40.555831+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -13130,7 +13130,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.684342+00:00",
+    "fetched_at": "2026-12-30T23:36:40.555901+00:00",
     "quality_score": 86,
     "quality_label": "Improving"
   },
@@ -13167,7 +13167,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.684422+00:00",
+    "fetched_at": "2026-12-30T23:36:40.555967+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13204,7 +13204,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:36.684465+00:00",
+    "fetched_at": "2026-12-30T23:36:40.556002+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13241,7 +13241,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:35.143118+00:00",
+    "fetched_at": "2026-12-30T23:36:39.429666+00:00",
     "quality_score": 82,
     "quality_label": "Improving"
   },
@@ -13278,7 +13278,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:35.143282+00:00",
+    "fetched_at": "2026-12-30T23:36:39.429805+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13315,7 +13315,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:35.143367+00:00",
+    "fetched_at": "2026-12-30T23:36:39.429873+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13352,7 +13352,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:35.145179+00:00",
+    "fetched_at": "2026-12-30T23:36:39.431231+00:00",
     "quality_score": 40,
     "quality_label": "Mixed / stable"
   },
@@ -13389,7 +13389,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:35.143449+00:00",
+    "fetched_at": "2026-12-30T23:36:39.429939+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13426,7 +13426,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:35.143508+00:00",
+    "fetched_at": "2026-12-30T23:36:39.429983+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13463,7 +13463,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:35.145664+00:00",
+    "fetched_at": "2026-12-30T23:36:39.431590+00:00",
     "quality_score": 0,
     "quality_label": "Weakening"
   },
@@ -13500,7 +13500,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:35.146147+00:00",
+    "fetched_at": "2026-12-30T23:36:39.431917+00:00",
     "quality_score": 54,
     "quality_label": "Mixed / stable"
   },
@@ -13537,7 +13537,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:35.146592+00:00",
+    "fetched_at": "2026-12-30T23:36:39.432234+00:00",
     "quality_score": 39,
     "quality_label": "Weakening"
   },
@@ -13574,7 +13574,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:35.146817+00:00",
+    "fetched_at": "2026-12-30T23:36:39.432404+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13611,7 +13611,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.684766+00:00",
+    "fetched_at": "2026-12-30T23:36:38.486314+00:00",
     "quality_score": 39,
     "quality_label": "Weakening"
   },
@@ -13648,7 +13648,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.684977+00:00",
+    "fetched_at": "2026-12-30T23:36:38.486502+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13685,7 +13685,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.685128+00:00",
+    "fetched_at": "2026-12-30T23:36:38.486629+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13722,7 +13722,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.687078+00:00",
+    "fetched_at": "2026-12-30T23:36:38.488158+00:00",
     "quality_score": 44,
     "quality_label": "Mixed / stable"
   },
@@ -13759,7 +13759,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.685212+00:00",
+    "fetched_at": "2026-12-30T23:36:38.486698+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13796,7 +13796,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.685290+00:00",
+    "fetched_at": "2026-12-30T23:36:38.486763+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13833,7 +13833,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.685344+00:00",
+    "fetched_at": "2026-12-30T23:36:38.486806+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -13870,7 +13870,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.687549+00:00",
+    "fetched_at": "2026-12-30T23:36:38.488529+00:00",
     "quality_score": 94,
     "quality_label": "Improving"
   },
@@ -13907,7 +13907,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.688033+00:00",
+    "fetched_at": "2026-12-30T23:36:38.488872+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -13944,7 +13944,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.688483+00:00",
+    "fetched_at": "2026-12-30T23:36:38.489205+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -13981,7 +13981,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:33.688709+00:00",
+    "fetched_at": "2026-12-30T23:36:38.489371+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14018,7 +14018,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:31.972589+00:00",
+    "fetched_at": "2026-12-30T23:36:37.399511+00:00",
     "quality_score": 89,
     "quality_label": "Improving"
   },
@@ -14055,7 +14055,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:31.972757+00:00",
+    "fetched_at": "2026-12-30T23:36:37.399655+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14092,7 +14092,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:31.972844+00:00",
+    "fetched_at": "2026-12-30T23:36:37.399727+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14129,7 +14129,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:31.975013+00:00",
+    "fetched_at": "2026-12-30T23:36:37.401189+00:00",
     "quality_score": 89,
     "quality_label": "Improving"
   },
@@ -14166,7 +14166,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:31.972949+00:00",
+    "fetched_at": "2026-12-30T23:36:37.399796+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14203,7 +14203,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:31.973016+00:00",
+    "fetched_at": "2026-12-30T23:36:37.399845+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14240,7 +14240,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:31.975505+00:00",
+    "fetched_at": "2026-12-30T23:36:37.401547+00:00",
     "quality_score": 41,
     "quality_label": "Mixed / stable"
   },
@@ -14277,7 +14277,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:31.976000+00:00",
+    "fetched_at": "2026-12-30T23:36:37.401885+00:00",
     "quality_score": 46,
     "quality_label": "Mixed / stable"
   },
@@ -14314,7 +14314,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:31.976245+00:00",
+    "fetched_at": "2026-12-30T23:36:37.402055+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -14351,7 +14351,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.525945+00:00",
+    "fetched_at": "2026-12-30T23:36:36.419846+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -14388,7 +14388,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.526141+00:00",
+    "fetched_at": "2026-12-30T23:36:36.420008+00:00",
     "quality_score": 59,
     "quality_label": "Mixed / stable"
   },
@@ -14425,7 +14425,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.526292+00:00",
+    "fetched_at": "2026-12-30T23:36:36.420137+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14462,7 +14462,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.528157+00:00",
+    "fetched_at": "2026-12-30T23:36:36.421570+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -14499,7 +14499,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.526374+00:00",
+    "fetched_at": "2026-12-30T23:36:36.420203+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14536,7 +14536,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.526452+00:00",
+    "fetched_at": "2026-12-30T23:36:36.420265+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14573,7 +14573,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.526508+00:00",
+    "fetched_at": "2026-12-30T23:36:36.420309+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14610,7 +14610,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.528625+00:00",
+    "fetched_at": "2026-12-30T23:36:36.421914+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -14647,7 +14647,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.529113+00:00",
+    "fetched_at": "2026-12-30T23:36:36.422245+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -14684,7 +14684,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.529577+00:00",
+    "fetched_at": "2026-12-30T23:36:36.422584+00:00",
     "quality_score": 22,
     "quality_label": "Weakening"
   },
@@ -14721,7 +14721,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:30.529822+00:00",
+    "fetched_at": "2026-12-30T23:36:36.422746+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14758,7 +14758,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.013047+00:00",
+    "fetched_at": "2026-12-30T23:36:35.492762+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -14795,7 +14795,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.013233+00:00",
+    "fetched_at": "2026-12-30T23:36:35.492920+00:00",
     "quality_score": 59,
     "quality_label": "Mixed / stable"
   },
@@ -14832,7 +14832,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.013403+00:00",
+    "fetched_at": "2026-12-30T23:36:35.493063+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14869,7 +14869,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.014975+00:00",
+    "fetched_at": "2026-12-30T23:36:35.494297+00:00",
     "quality_score": 75,
     "quality_label": "Improving"
   },
@@ -14906,7 +14906,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.013540+00:00",
+    "fetched_at": "2026-12-30T23:36:35.493178+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14943,7 +14943,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.013618+00:00",
+    "fetched_at": "2026-12-30T23:36:35.493241+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -14980,7 +14980,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.013692+00:00",
+    "fetched_at": "2026-12-30T23:36:35.493303+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15017,7 +15017,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.013742+00:00",
+    "fetched_at": "2026-12-30T23:36:35.493344+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15054,7 +15054,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.015089+00:00",
+    "fetched_at": "2026-12-30T23:36:35.494405+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -15091,7 +15091,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.015196+00:00",
+    "fetched_at": "2026-12-30T23:36:35.494497+00:00",
     "quality_score": 84,
     "quality_label": "Improving"
   },
@@ -15128,7 +15128,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.015295+00:00",
+    "fetched_at": "2026-12-30T23:36:35.494581+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15165,7 +15165,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:29.015345+00:00",
+    "fetched_at": "2026-12-30T23:36:35.494621+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15202,7 +15202,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:27.693258+00:00",
+    "fetched_at": "2026-12-30T23:36:34.479447+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -15239,7 +15239,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:27.693446+00:00",
+    "fetched_at": "2026-12-30T23:36:34.479611+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -15276,7 +15276,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:27.693595+00:00",
+    "fetched_at": "2026-12-30T23:36:34.479732+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15313,7 +15313,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:27.695528+00:00",
+    "fetched_at": "2026-12-30T23:36:34.481204+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -15350,7 +15350,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:27.693676+00:00",
+    "fetched_at": "2026-12-30T23:36:34.479796+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15387,7 +15387,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:27.693755+00:00",
+    "fetched_at": "2026-12-30T23:36:34.479857+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15424,7 +15424,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:27.693814+00:00",
+    "fetched_at": "2026-12-30T23:36:34.479902+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15461,7 +15461,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:27.696023+00:00",
+    "fetched_at": "2026-12-30T23:36:34.481557+00:00",
     "quality_score": 52,
     "quality_label": "Mixed / stable"
   },
@@ -15498,7 +15498,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:27.696487+00:00",
+    "fetched_at": "2026-12-30T23:36:34.481878+00:00",
     "quality_score": 70,
     "quality_label": "Improving"
   },
@@ -15535,7 +15535,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:27.696724+00:00",
+    "fetched_at": "2026-12-30T23:36:34.482043+00:00",
     "quality_score": 63,
     "quality_label": "Mixed / stable"
   },
@@ -15572,7 +15572,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:26.360304+00:00",
+    "fetched_at": "2026-12-30T23:36:33.565413+00:00",
     "quality_score": 74,
     "quality_label": "Improving"
   },
@@ -15609,7 +15609,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:26.360467+00:00",
+    "fetched_at": "2026-12-30T23:36:33.565561+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15646,7 +15646,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:26.360553+00:00",
+    "fetched_at": "2026-12-30T23:36:33.565632+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15683,7 +15683,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:26.362374+00:00",
+    "fetched_at": "2026-12-30T23:36:33.567034+00:00",
     "quality_score": 23,
     "quality_label": "Weakening"
   },
@@ -15720,7 +15720,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:26.360637+00:00",
+    "fetched_at": "2026-12-30T23:36:33.565701+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15757,7 +15757,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:26.360701+00:00",
+    "fetched_at": "2026-12-30T23:36:33.565750+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -15794,7 +15794,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:26.362851+00:00",
+    "fetched_at": "2026-12-30T23:36:33.567381+00:00",
     "quality_score": 47,
     "quality_label": "Mixed / stable"
   },
@@ -15831,7 +15831,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:26.363338+00:00",
+    "fetched_at": "2026-12-30T23:36:33.567796+00:00",
     "quality_score": 93,
     "quality_label": "Improving"
   },
@@ -15868,7 +15868,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:26.363576+00:00",
+    "fetched_at": "2026-12-30T23:36:33.567968+00:00",
     "quality_score": 55,
     "quality_label": "Mixed / stable"
   },
@@ -15905,7 +15905,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.903736+00:00",
+    "fetched_at": "2026-12-30T23:36:32.505608+00:00",
     "quality_score": 42,
     "quality_label": "Mixed / stable"
   },
@@ -15942,7 +15942,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.903950+00:00",
+    "fetched_at": "2026-12-30T23:36:32.505776+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -15979,7 +15979,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.904130+00:00",
+    "fetched_at": "2026-12-30T23:36:32.505927+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -16016,7 +16016,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.906084+00:00",
+    "fetched_at": "2026-12-30T23:36:32.507436+00:00",
     "quality_score": 89,
     "quality_label": "Improving"
   },
@@ -16053,7 +16053,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.904274+00:00",
+    "fetched_at": "2026-12-30T23:36:32.506049+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16090,7 +16090,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.904353+00:00",
+    "fetched_at": "2026-12-30T23:36:32.506113+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16127,7 +16127,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.904429+00:00",
+    "fetched_at": "2026-12-30T23:36:32.506178+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16164,7 +16164,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.904483+00:00",
+    "fetched_at": "2026-12-30T23:36:32.506222+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16201,7 +16201,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.906542+00:00",
+    "fetched_at": "2026-12-30T23:36:32.507774+00:00",
     "quality_score": 58,
     "quality_label": "Mixed / stable"
   },
@@ -16238,7 +16238,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.907045+00:00",
+    "fetched_at": "2026-12-30T23:36:32.508096+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -16275,7 +16275,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.907496+00:00",
+    "fetched_at": "2026-12-30T23:36:32.508426+00:00",
     "quality_score": 73,
     "quality_label": "Improving"
   },
@@ -16312,7 +16312,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:24.907718+00:00",
+    "fetched_at": "2026-12-30T23:36:32.508590+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16349,7 +16349,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:21.831320+00:00",
+    "fetched_at": "2026-12-30T23:36:29.226968+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -16386,7 +16386,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:21.831490+00:00",
+    "fetched_at": "2026-12-30T23:36:29.227109+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16423,7 +16423,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:21.831578+00:00",
+    "fetched_at": "2026-12-30T23:36:29.227179+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16460,7 +16460,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:21.833357+00:00",
+    "fetched_at": "2026-12-30T23:36:29.228568+00:00",
     "quality_score": 39,
     "quality_label": "Weakening"
   },
@@ -16497,7 +16497,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:21.831661+00:00",
+    "fetched_at": "2026-12-30T23:36:29.227247+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16534,7 +16534,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:21.831718+00:00",
+    "fetched_at": "2026-12-30T23:36:29.227293+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16571,7 +16571,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:21.833825+00:00",
+    "fetched_at": "2026-12-30T23:36:29.228908+00:00",
     "quality_score": 0,
     "quality_label": "Weakening"
   },
@@ -16608,7 +16608,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:21.834312+00:00",
+    "fetched_at": "2026-12-30T23:36:29.229244+00:00",
     "quality_score": 47,
     "quality_label": "Mixed / stable"
   },
@@ -16645,7 +16645,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:21.834564+00:00",
+    "fetched_at": "2026-12-30T23:36:29.229425+00:00",
     "quality_score": 73,
     "quality_label": "Improving"
   },
@@ -16682,7 +16682,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:20.276413+00:00",
+    "fetched_at": "2026-12-30T23:36:27.907606+00:00",
     "quality_score": 42,
     "quality_label": "Mixed / stable"
   },
@@ -16719,7 +16719,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:20.276590+00:00",
+    "fetched_at": "2026-12-30T23:36:27.907749+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16756,7 +16756,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:20.276675+00:00",
+    "fetched_at": "2026-12-30T23:36:27.907819+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16793,7 +16793,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:20.278457+00:00",
+    "fetched_at": "2026-12-30T23:36:27.909214+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -16830,7 +16830,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:20.276756+00:00",
+    "fetched_at": "2026-12-30T23:36:27.907884+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16867,7 +16867,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:20.276812+00:00",
+    "fetched_at": "2026-12-30T23:36:27.907930+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -16904,7 +16904,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:20.278943+00:00",
+    "fetched_at": "2026-12-30T23:36:27.909574+00:00",
     "quality_score": 79,
     "quality_label": "Improving"
   },
@@ -16941,7 +16941,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:20.279408+00:00",
+    "fetched_at": "2026-12-30T23:36:27.909906+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -16978,7 +16978,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:20.279642+00:00",
+    "fetched_at": "2026-12-30T23:36:27.910074+00:00",
     "quality_score": 62,
     "quality_label": "Mixed / stable"
   },
@@ -17015,7 +17015,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:18.971925+00:00",
+    "fetched_at": "2026-12-30T23:36:26.813262+00:00",
     "quality_score": 52,
     "quality_label": "Mixed / stable"
   },
@@ -17052,7 +17052,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:18.972097+00:00",
+    "fetched_at": "2026-12-30T23:36:26.813425+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17089,7 +17089,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:18.972183+00:00",
+    "fetched_at": "2026-12-30T23:36:26.813497+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17126,7 +17126,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:18.974099+00:00",
+    "fetched_at": "2026-12-30T23:36:26.814978+00:00",
     "quality_score": 44,
     "quality_label": "Mixed / stable"
   },
@@ -17163,7 +17163,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:18.972265+00:00",
+    "fetched_at": "2026-12-30T23:36:26.813565+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17200,7 +17200,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:18.972321+00:00",
+    "fetched_at": "2026-12-30T23:36:26.813612+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17237,7 +17237,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:18.974574+00:00",
+    "fetched_at": "2026-12-30T23:36:26.815330+00:00",
     "quality_score": 37,
     "quality_label": "Weakening"
   },
@@ -17274,7 +17274,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:18.975067+00:00",
+    "fetched_at": "2026-12-30T23:36:26.815691+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -17311,7 +17311,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:18.975518+00:00",
+    "fetched_at": "2026-12-30T23:36:26.816025+00:00",
     "quality_score": 73,
     "quality_label": "Improving"
   },
@@ -17348,7 +17348,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:18.975744+00:00",
+    "fetched_at": "2026-12-30T23:36:26.816232+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17385,7 +17385,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.818757+00:00",
+    "fetched_at": "2026-12-30T23:36:25.738331+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -17422,7 +17422,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.818972+00:00",
+    "fetched_at": "2026-12-30T23:36:25.738511+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -17459,7 +17459,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.819125+00:00",
+    "fetched_at": "2026-12-30T23:36:25.738639+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17496,7 +17496,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.821043+00:00",
+    "fetched_at": "2026-12-30T23:36:25.740162+00:00",
     "quality_score": 22,
     "quality_label": "Weakening"
   },
@@ -17533,7 +17533,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.819207+00:00",
+    "fetched_at": "2026-12-30T23:36:25.738706+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17570,7 +17570,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.819284+00:00",
+    "fetched_at": "2026-12-30T23:36:25.738771+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17607,7 +17607,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.819338+00:00",
+    "fetched_at": "2026-12-30T23:36:25.738815+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17644,7 +17644,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.821516+00:00",
+    "fetched_at": "2026-12-30T23:36:25.740519+00:00",
     "quality_score": 64,
     "quality_label": "Mixed / stable"
   },
@@ -17681,7 +17681,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.821995+00:00",
+    "fetched_at": "2026-12-30T23:36:25.740850+00:00",
     "quality_score": 54,
     "quality_label": "Mixed / stable"
   },
@@ -17718,7 +17718,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.822445+00:00",
+    "fetched_at": "2026-12-30T23:36:25.741176+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -17755,7 +17755,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:17.822670+00:00",
+    "fetched_at": "2026-12-30T23:36:25.741337+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17792,7 +17792,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:16.502757+00:00",
+    "fetched_at": "2026-12-30T23:36:24.925328+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -17829,7 +17829,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:16.502940+00:00",
+    "fetched_at": "2026-12-30T23:36:24.925488+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17866,7 +17866,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:16.503074+00:00",
+    "fetched_at": "2026-12-30T23:36:24.925597+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17903,7 +17903,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:16.504345+00:00",
+    "fetched_at": "2026-12-30T23:36:24.926586+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -17940,7 +17940,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:16.503142+00:00",
+    "fetched_at": "2026-12-30T23:36:24.925651+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -17977,7 +17977,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:16.503206+00:00",
+    "fetched_at": "2026-12-30T23:36:24.925702+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18014,7 +18014,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:16.503254+00:00",
+    "fetched_at": "2026-12-30T23:36:24.925739+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18051,7 +18051,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:16.504438+00:00",
+    "fetched_at": "2026-12-30T23:36:24.926662+00:00",
     "quality_score": 28,
     "quality_label": "Weakening"
   },
@@ -18088,7 +18088,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:16.504524+00:00",
+    "fetched_at": "2026-12-30T23:36:24.926734+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -18125,7 +18125,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:16.504570+00:00",
+    "fetched_at": "2026-12-30T23:36:24.926771+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18162,7 +18162,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.900994+00:00",
+    "fetched_at": "2026-12-30T23:36:24.006033+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -18199,7 +18199,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.901185+00:00",
+    "fetched_at": "2026-12-30T23:36:24.006196+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -18236,7 +18236,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.901334+00:00",
+    "fetched_at": "2026-12-30T23:36:24.006320+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18273,7 +18273,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.903303+00:00",
+    "fetched_at": "2026-12-30T23:36:24.007855+00:00",
     "quality_score": 39,
     "quality_label": "Weakening"
   },
@@ -18310,7 +18310,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.901415+00:00",
+    "fetched_at": "2026-12-30T23:36:24.006387+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18347,7 +18347,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.901491+00:00",
+    "fetched_at": "2026-12-30T23:36:24.006478+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18384,7 +18384,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.901546+00:00",
+    "fetched_at": "2026-12-30T23:36:24.006525+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18421,7 +18421,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.903781+00:00",
+    "fetched_at": "2026-12-30T23:36:24.008190+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18458,7 +18458,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.904268+00:00",
+    "fetched_at": "2026-12-30T23:36:24.008539+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -18495,7 +18495,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.904721+00:00",
+    "fetched_at": "2026-12-30T23:36:24.008861+00:00",
     "quality_score": 73,
     "quality_label": "Improving"
   },
@@ -18532,7 +18532,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:14.904965+00:00",
+    "fetched_at": "2026-12-30T23:36:24.009019+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18569,7 +18569,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:13.366683+00:00",
+    "fetched_at": "2026-12-30T23:36:22.960062+00:00",
     "quality_score": 82,
     "quality_label": "Improving"
   },
@@ -18606,7 +18606,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:13.366849+00:00",
+    "fetched_at": "2026-12-30T23:36:22.960206+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18643,7 +18643,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:13.366959+00:00",
+    "fetched_at": "2026-12-30T23:36:22.960278+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18680,7 +18680,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:13.368750+00:00",
+    "fetched_at": "2026-12-30T23:36:22.961730+00:00",
     "quality_score": 32,
     "quality_label": "Weakening"
   },
@@ -18717,7 +18717,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:13.367045+00:00",
+    "fetched_at": "2026-12-30T23:36:22.960346+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18754,7 +18754,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:13.367103+00:00",
+    "fetched_at": "2026-12-30T23:36:22.960419+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18791,7 +18791,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:13.369248+00:00",
+    "fetched_at": "2026-12-30T23:36:22.962083+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -18828,7 +18828,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:13.369709+00:00",
+    "fetched_at": "2026-12-30T23:36:22.962437+00:00",
     "quality_score": 86,
     "quality_label": "Improving"
   },
@@ -18865,7 +18865,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:13.370189+00:00",
+    "fetched_at": "2026-12-30T23:36:22.962773+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -18902,7 +18902,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:13.370415+00:00",
+    "fetched_at": "2026-12-30T23:36:22.962937+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -18939,7 +18939,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:12.188495+00:00",
+    "fetched_at": "2026-12-30T23:36:21.825163+00:00",
     "quality_score": 47,
     "quality_label": "Mixed / stable"
   },
@@ -18976,7 +18976,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:12.189000+00:00",
+    "fetched_at": "2026-12-30T23:36:21.825529+00:00",
     "quality_score": 37,
     "quality_label": "Weakening"
   },
@@ -19013,7 +19013,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:12.189480+00:00",
+    "fetched_at": "2026-12-30T23:36:21.825859+00:00",
     "quality_score": 0,
     "quality_label": "Weakening"
   },
@@ -19050,7 +19050,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:12.189960+00:00",
+    "fetched_at": "2026-12-30T23:36:21.826172+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -19087,7 +19087,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:12.190195+00:00",
+    "fetched_at": "2026-12-30T23:36:21.826330+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19124,7 +19124,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.309809+00:00",
+    "fetched_at": "2026-12-30T23:36:19.340354+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -19161,7 +19161,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.310024+00:00",
+    "fetched_at": "2026-12-30T23:36:19.340536+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -19198,7 +19198,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.310203+00:00",
+    "fetched_at": "2026-12-30T23:36:19.340687+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19235,7 +19235,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.312257+00:00",
+    "fetched_at": "2026-12-30T23:36:19.342281+00:00",
     "quality_score": 0,
     "quality_label": "Weakening"
   },
@@ -19272,7 +19272,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.310348+00:00",
+    "fetched_at": "2026-12-30T23:36:19.340807+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19309,7 +19309,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.310429+00:00",
+    "fetched_at": "2026-12-30T23:36:19.340878+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19346,7 +19346,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.310505+00:00",
+    "fetched_at": "2026-12-30T23:36:19.340942+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19383,7 +19383,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.310557+00:00",
+    "fetched_at": "2026-12-30T23:36:19.340989+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19420,7 +19420,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.312731+00:00",
+    "fetched_at": "2026-12-30T23:36:19.342696+00:00",
     "quality_score": 64,
     "quality_label": "Mixed / stable"
   },
@@ -19457,7 +19457,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.313221+00:00",
+    "fetched_at": "2026-12-30T23:36:19.343035+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -19494,7 +19494,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.313680+00:00",
+    "fetched_at": "2026-12-30T23:36:19.343360+00:00",
     "quality_score": 63,
     "quality_label": "Mixed / stable"
   },
@@ -19531,7 +19531,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:09.313920+00:00",
+    "fetched_at": "2026-12-30T23:36:19.343539+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19568,7 +19568,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:05.935276+00:00",
+    "fetched_at": "2026-12-30T23:36:16.499081+00:00",
     "quality_score": 60,
     "quality_label": "Mixed / stable"
   },
@@ -19605,7 +19605,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:05.935461+00:00",
+    "fetched_at": "2026-12-30T23:36:16.499245+00:00",
     "quality_score": 59,
     "quality_label": "Mixed / stable"
   },
@@ -19642,7 +19642,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:05.935604+00:00",
+    "fetched_at": "2026-12-30T23:36:16.499367+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19679,7 +19679,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:05.937133+00:00",
+    "fetched_at": "2026-12-30T23:36:16.500625+00:00",
     "quality_score": 58,
     "quality_label": "Mixed / stable"
   },
@@ -19716,7 +19716,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:05.935684+00:00",
+    "fetched_at": "2026-12-30T23:36:16.499449+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19753,7 +19753,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:05.935760+00:00",
+    "fetched_at": "2026-12-30T23:36:16.499514+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19790,7 +19790,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:05.935813+00:00",
+    "fetched_at": "2026-12-30T23:36:16.499558+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19827,7 +19827,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:05.937247+00:00",
+    "fetched_at": "2026-12-30T23:36:16.500721+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -19864,7 +19864,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:05.937353+00:00",
+    "fetched_at": "2026-12-30T23:36:16.500812+00:00",
     "quality_score": 84,
     "quality_label": "Improving"
   },
@@ -19901,7 +19901,7 @@
     "cash_metrics_applicable": false,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:05.937408+00:00",
+    "fetched_at": "2026-12-30T23:36:16.500857+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -19938,7 +19938,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.512004+00:00",
+    "fetched_at": "2026-12-30T23:36:15.373199+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -19975,7 +19975,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.512211+00:00",
+    "fetched_at": "2026-12-30T23:36:15.373362+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -20012,7 +20012,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.512435+00:00",
+    "fetched_at": "2026-12-30T23:36:15.373531+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20049,7 +20049,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.514494+00:00",
+    "fetched_at": "2026-12-30T23:36:15.375072+00:00",
     "quality_score": 44,
     "quality_label": "Mixed / stable"
   },
@@ -20086,7 +20086,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.512583+00:00",
+    "fetched_at": "2026-12-30T23:36:15.373650+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20123,7 +20123,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.512663+00:00",
+    "fetched_at": "2026-12-30T23:36:15.373713+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20160,7 +20160,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.512738+00:00",
+    "fetched_at": "2026-12-30T23:36:15.373775+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20197,7 +20197,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.512790+00:00",
+    "fetched_at": "2026-12-30T23:36:15.373817+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20234,7 +20234,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.514998+00:00",
+    "fetched_at": "2026-12-30T23:36:15.375464+00:00",
     "quality_score": 87,
     "quality_label": "Improving"
   },
@@ -20271,7 +20271,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.515471+00:00",
+    "fetched_at": "2026-12-30T23:36:15.375817+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -20308,7 +20308,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.515930+00:00",
+    "fetched_at": "2026-12-30T23:36:15.376144+00:00",
     "quality_score": 73,
     "quality_label": "Improving"
   },
@@ -20345,7 +20345,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:04.516170+00:00",
+    "fetched_at": "2026-12-30T23:36:15.376307+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20382,7 +20382,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:03.555186+00:00",
+    "fetched_at": "2026-12-30T23:36:14.434844+00:00",
     "quality_score": 70,
     "quality_label": "Improving"
   },
@@ -20419,7 +20419,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:03.555657+00:00",
+    "fetched_at": "2026-12-30T23:36:14.435196+00:00",
     "quality_score": 6,
     "quality_label": "Weakening"
   },
@@ -20456,7 +20456,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:03.556144+00:00",
+    "fetched_at": "2026-12-30T23:36:14.435551+00:00",
     "quality_score": 62,
     "quality_label": "Mixed / stable"
   },
@@ -20493,7 +20493,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:03.556382+00:00",
+    "fetched_at": "2026-12-30T23:36:14.435718+00:00",
     "quality_score": 22,
     "quality_label": "Weakening"
   },
@@ -20530,7 +20530,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.256556+00:00",
+    "fetched_at": "2026-12-30T23:36:13.286126+00:00",
     "quality_score": 66,
     "quality_label": "Mixed / stable"
   },
@@ -20567,7 +20567,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.256747+00:00",
+    "fetched_at": "2026-12-30T23:36:13.286289+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20604,7 +20604,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.256957+00:00",
+    "fetched_at": "2026-12-30T23:36:13.286451+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20641,7 +20641,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.259091+00:00",
+    "fetched_at": "2026-12-30T23:36:13.288126+00:00",
     "quality_score": 94,
     "quality_label": "Improving"
   },
@@ -20678,7 +20678,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.257115+00:00",
+    "fetched_at": "2026-12-30T23:36:13.286574+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20715,7 +20715,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.257196+00:00",
+    "fetched_at": "2026-12-30T23:36:13.286637+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20752,7 +20752,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.257270+00:00",
+    "fetched_at": "2026-12-30T23:36:13.286705+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20789,7 +20789,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.257321+00:00",
+    "fetched_at": "2026-12-30T23:36:13.286748+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20826,7 +20826,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.259564+00:00",
+    "fetched_at": "2026-12-30T23:36:13.288491+00:00",
     "quality_score": 63,
     "quality_label": "Mixed / stable"
   },
@@ -20863,7 +20863,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.260054+00:00",
+    "fetched_at": "2026-12-30T23:36:13.288832+00:00",
     "quality_score": 87,
     "quality_label": "Improving"
   },
@@ -20900,7 +20900,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.260502+00:00",
+    "fetched_at": "2026-12-30T23:36:13.289159+00:00",
     "quality_score": 40,
     "quality_label": "Mixed / stable"
   },
@@ -20937,7 +20937,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:02.260727+00:00",
+    "fetched_at": "2026-12-30T23:36:13.289323+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -20974,7 +20974,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:01.040801+00:00",
+    "fetched_at": "2026-12-30T23:36:12.291275+00:00",
     "quality_score": 34,
     "quality_label": "Weakening"
   },
@@ -21011,7 +21011,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:01.041016+00:00",
+    "fetched_at": "2026-12-30T23:36:12.291539+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21048,7 +21048,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:01.041169+00:00",
+    "fetched_at": "2026-12-30T23:36:12.291704+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21085,7 +21085,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:01.043018+00:00",
+    "fetched_at": "2026-12-30T23:36:12.294001+00:00",
     "quality_score": 96,
     "quality_label": "Improving"
   },
@@ -21122,7 +21122,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:01.041252+00:00",
+    "fetched_at": "2026-12-30T23:36:12.291834+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21159,7 +21159,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:01.041331+00:00",
+    "fetched_at": "2026-12-30T23:36:12.291933+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21196,7 +21196,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:01.041385+00:00",
+    "fetched_at": "2026-12-30T23:36:12.291987+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21233,7 +21233,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:01.043496+00:00",
+    "fetched_at": "2026-12-30T23:36:12.294568+00:00",
     "quality_score": 54,
     "quality_label": "Mixed / stable"
   },
@@ -21270,7 +21270,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:01.043994+00:00",
+    "fetched_at": "2026-12-30T23:36:12.295132+00:00",
     "quality_score": 96,
     "quality_label": "Improving"
   },
@@ -21307,7 +21307,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:01.044247+00:00",
+    "fetched_at": "2026-12-30T23:36:12.295433+00:00",
     "quality_score": 22,
     "quality_label": "Weakening"
   },
@@ -21344,7 +21344,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:59.999719+00:00",
+    "fetched_at": "2026-12-30T23:36:11.273177+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -21381,7 +21381,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:59.999928+00:00",
+    "fetched_at": "2026-12-30T23:36:11.273340+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -21418,7 +21418,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:00.000114+00:00",
+    "fetched_at": "2026-12-30T23:36:11.273503+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21455,7 +21455,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:00.002194+00:00",
+    "fetched_at": "2026-12-30T23:36:11.275152+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -21492,7 +21492,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:00.000261+00:00",
+    "fetched_at": "2026-12-30T23:36:11.273621+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21529,7 +21529,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:00.000339+00:00",
+    "fetched_at": "2026-12-30T23:36:11.273684+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21566,7 +21566,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:00.000415+00:00",
+    "fetched_at": "2026-12-30T23:36:11.273746+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21603,7 +21603,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:00.000467+00:00",
+    "fetched_at": "2026-12-30T23:36:11.273789+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21640,7 +21640,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:00.002667+00:00",
+    "fetched_at": "2026-12-30T23:36:11.275510+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -21677,7 +21677,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:00.003189+00:00",
+    "fetched_at": "2026-12-30T23:36:11.275852+00:00",
     "quality_score": 100,
     "quality_label": "Improving"
   },
@@ -21714,7 +21714,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:00.003637+00:00",
+    "fetched_at": "2026-12-30T23:36:11.276178+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -21751,7 +21751,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:30:00.003866+00:00",
+    "fetched_at": "2026-12-30T23:36:11.276337+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21788,7 +21788,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:58.811665+00:00",
+    "fetched_at": "2026-12-30T23:36:10.334912+00:00",
     "quality_score": 82,
     "quality_label": "Improving"
   },
@@ -21825,7 +21825,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:58.811830+00:00",
+    "fetched_at": "2026-12-30T23:36:10.335051+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21862,7 +21862,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:58.811933+00:00",
+    "fetched_at": "2026-12-30T23:36:10.335119+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21899,7 +21899,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:58.813799+00:00",
+    "fetched_at": "2026-12-30T23:36:10.336617+00:00",
     "quality_score": 63,
     "quality_label": "Mixed / stable"
   },
@@ -21936,7 +21936,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:58.812021+00:00",
+    "fetched_at": "2026-12-30T23:36:10.335186+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -21973,7 +21973,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:58.812079+00:00",
+    "fetched_at": "2026-12-30T23:36:10.335231+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22010,7 +22010,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:58.814294+00:00",
+    "fetched_at": "2026-12-30T23:36:10.336985+00:00",
     "quality_score": 55,
     "quality_label": "Mixed / stable"
   },
@@ -22047,7 +22047,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:58.814758+00:00",
+    "fetched_at": "2026-12-30T23:36:10.337321+00:00",
     "quality_score": 62,
     "quality_label": "Mixed / stable"
   },
@@ -22084,7 +22084,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:58.815229+00:00",
+    "fetched_at": "2026-12-30T23:36:10.337665+00:00",
     "quality_score": 22,
     "quality_label": "Weakening"
   },
@@ -22121,7 +22121,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:58.815453+00:00",
+    "fetched_at": "2026-12-30T23:36:10.337829+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22158,7 +22158,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.677513+00:00",
+    "fetched_at": "2026-12-30T23:36:09.346256+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -22195,7 +22195,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.677704+00:00",
+    "fetched_at": "2026-12-30T23:36:09.346437+00:00",
     "quality_score": 59,
     "quality_label": "Mixed / stable"
   },
@@ -22232,7 +22232,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.677854+00:00",
+    "fetched_at": "2026-12-30T23:36:09.346563+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22269,7 +22269,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.679800+00:00",
+    "fetched_at": "2026-12-30T23:36:09.348081+00:00",
     "quality_score": 87,
     "quality_label": "Improving"
   },
@@ -22306,7 +22306,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.677959+00:00",
+    "fetched_at": "2026-12-30T23:36:09.346629+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22343,7 +22343,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.678041+00:00",
+    "fetched_at": "2026-12-30T23:36:09.346693+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22380,7 +22380,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.678098+00:00",
+    "fetched_at": "2026-12-30T23:36:09.346738+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22417,7 +22417,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.680302+00:00",
+    "fetched_at": "2026-12-30T23:36:09.348440+00:00",
     "quality_score": 94,
     "quality_label": "Improving"
   },
@@ -22454,7 +22454,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.680764+00:00",
+    "fetched_at": "2026-12-30T23:36:09.348785+00:00",
     "quality_score": 93,
     "quality_label": "Improving"
   },
@@ -22491,7 +22491,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.681232+00:00",
+    "fetched_at": "2026-12-30T23:36:09.349127+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -22528,7 +22528,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:57.681455+00:00",
+    "fetched_at": "2026-12-30T23:36:09.349294+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22565,7 +22565,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:56.449275+00:00",
+    "fetched_at": "2026-12-30T23:36:08.238241+00:00",
     "quality_score": 98,
     "quality_label": "Improving"
   },
@@ -22602,7 +22602,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:56.449436+00:00",
+    "fetched_at": "2026-12-30T23:36:08.238383+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22639,7 +22639,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:56.449523+00:00",
+    "fetched_at": "2026-12-30T23:36:08.238470+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22676,7 +22676,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:56.451379+00:00",
+    "fetched_at": "2026-12-30T23:36:08.239933+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -22713,7 +22713,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:56.449604+00:00",
+    "fetched_at": "2026-12-30T23:36:08.238539+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22750,7 +22750,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:56.449661+00:00",
+    "fetched_at": "2026-12-30T23:36:08.238586+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22787,7 +22787,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:56.451851+00:00",
+    "fetched_at": "2026-12-30T23:36:08.240287+00:00",
     "quality_score": 96,
     "quality_label": "Improving"
   },
@@ -22824,7 +22824,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:56.452350+00:00",
+    "fetched_at": "2026-12-30T23:36:08.240642+00:00",
     "quality_score": 81,
     "quality_label": "Improving"
   },
@@ -22861,7 +22861,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:56.452804+00:00",
+    "fetched_at": "2026-12-30T23:36:08.240971+00:00",
     "quality_score": 78,
     "quality_label": "Improving"
   },
@@ -22898,7 +22898,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:56.453060+00:00",
+    "fetched_at": "2026-12-30T23:36:08.241188+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -22935,7 +22935,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.154335+00:00",
+    "fetched_at": "2026-12-30T23:36:07.239610+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -22972,7 +22972,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.154537+00:00",
+    "fetched_at": "2026-12-30T23:36:07.239782+00:00",
     "quality_score": 68,
     "quality_label": "Mixed / stable"
   },
@@ -23009,7 +23009,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.154717+00:00",
+    "fetched_at": "2026-12-30T23:36:07.239935+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -23046,7 +23046,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.156830+00:00",
+    "fetched_at": "2026-12-30T23:36:07.241711+00:00",
     "quality_score": 91,
     "quality_label": "Improving"
   },
@@ -23083,7 +23083,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.154863+00:00",
+    "fetched_at": "2026-12-30T23:36:07.240057+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -23120,7 +23120,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.154965+00:00",
+    "fetched_at": "2026-12-30T23:36:07.240122+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -23157,7 +23157,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.155044+00:00",
+    "fetched_at": "2026-12-30T23:36:07.240186+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -23194,7 +23194,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.155098+00:00",
+    "fetched_at": "2026-12-30T23:36:07.240230+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   },
@@ -23231,7 +23231,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.157335+00:00",
+    "fetched_at": "2026-12-30T23:36:07.242059+00:00",
     "quality_score": 54,
     "quality_label": "Mixed / stable"
   },
@@ -23268,7 +23268,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.157801+00:00",
+    "fetched_at": "2026-12-30T23:36:07.242406+00:00",
     "quality_score": 36,
     "quality_label": "Weakening"
   },
@@ -23305,7 +23305,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.158276+00:00",
+    "fetched_at": "2026-12-30T23:36:07.242742+00:00",
     "quality_score": 62,
     "quality_label": "Mixed / stable"
   },
@@ -23342,7 +23342,7 @@
     "cash_metrics_applicable": true,
     "currency": "INR",
     "source": "Yahoo Finance via yfinance",
-    "fetched_at": "2026-12-29T20:29:55.158505+00:00",
+    "fetched_at": "2026-12-30T23:36:07.242904+00:00",
     "quality_score": 50,
     "quality_label": "Mixed / stable"
   }
